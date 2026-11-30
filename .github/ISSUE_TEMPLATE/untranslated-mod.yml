@@ -1,0 +1,15 @@
+name: 未收录/翻译错误
+description: 报告未翻译的模组或错误译文
+title: "[词典] "
+labels: ["dictionary"]
+body:
+  - type: input
+    id: modid
+    attributes: {label: 创意工坊 ID, placeholder: "例如 1725950119"}
+    validations: {required: true}
+  - type: input
+    id: link
+    attributes: {label: 创意工坊链接}
+  - type: textarea
+    id: detail
+    attributes: {label: 说明, description: 未翻译/错译/建议译名}
