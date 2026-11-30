@@ -1,36 +1,30 @@
-# 缺氧模组翻译（ONI Mod Translator）
+# 缺氧模组名称翻译（ONI Mod Name Translator）
 
-在《缺氧》模组列表里把英文模组名显示成 **中文（English）**，并翻译模组描述 tooltip。
+在《缺氧》模组列表里，把热门模组的英文标题显示为 **中文（English）**，未收录的模组自动回退英文原文，不改游戏内建筑/物品文本。
 
-## 安装
-1. 关闭游戏。
-2. 把整个 `OniModTranslator` 文件夹放到：
-   `C:\Users\<你>\Documents\Klei\OxygenNotIncluded\mods\Local\OniModTranslator`
-3. 启动游戏，在「模组」列表里勾选启用「缺氧模组翻译」。
-4. 首次启用后建议重启一次游戏。
+- 工坊：https://steamcommunity.com/sharedfiles/filedetails/?id=3848443531
+- 当前词典：v7，231 条
+- 支持中英双语 / 纯中文 / 英文三档
+- 底部「更新语言」可检查词典更新，也可填 DeepSeek API key 补翻缺失条目
 
 ## 使用
-- 模组列表底部、`Steam创意工坊` 右边有「语言：中文（EN）」按钮。
-- 点一下在 `中文（English）` → `中文` → `English` 之间循环，立即生效。
-- 标题本身已含中文的模组会自动跳过，不重复加中文。
 
-## 更新词典
-- 启动时自动检查一次（无网络/失败静默，不影响游戏）。
-- 词典来源：`dict/zh-hans.json`，也可手动替换。
-- 目前内置 1230 条（24 条个人订阅 + 26 条热门补充，version 2）。
+1. 订阅工坊模组，或在游戏「模组」列表里勾选启用；
+2. 首次启用后重启一次游戏；
+3. 模组列表底部出现「语言：中文（EN）」；
+4. 点「更新语言」可按需更新词典。
 
-## 配置
-`settings.json`：
-```json
-{
-  "mode": "bilingual",          // bilingual / zh / en
-  "translateDescriptions": true,
-  "autoCheck": true,
-  "dictVersion": 0,
-  "updateUrls": [ ... ]
-}
-```
+## 词典
 
-## 已知问题
-- 语言选择目前用按钮循环，不是下拉框；下拉框模板在克隆后点击无效，后续版本再修。
-- 未收录的模组保持英文。
+- 文件：`zh-hans.json`
+- 版本：v7
+- 条数：231
+- 未收录模组显示英文，这是预期行为
+
+## 反馈
+
+发现漏翻、错译，或想补模组：
+
+https://github.com/chenyanovo2026/oni-mod-titles/issues
+
+欢迎直接提 issue，附模组工坊链接或 ID。
