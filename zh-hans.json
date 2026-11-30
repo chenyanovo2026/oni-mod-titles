@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 8,
+  "version": 11,
   "updated": "2026-11-30",
   "entries": {
     "1717463209": {
@@ -1394,6 +1394,954 @@
       "zh": "面板缩放",
       "desc": "",
       "ver": 8
+    },
+    "1830443217": {
+      "en": "Travel tube crossing wall and ladder",
+      "zh": "穿墙与梯子的运输管道",
+      "desc": "",
+      "ver": 9
+    },
+    "2206905516": {
+      "en": "Smart Egg Incubator(DLC Compatible)",
+      "zh": "智能孵蛋器（兼容DLC）",
+      "desc": "",
+      "ver": 9
+    },
+    "3542667178": {
+      "en": "Better Repair",
+      "zh": "更好的维修",
+      "desc": "",
+      "ver": 9
+    },
+    "3028181310": {
+      "en": "Advanced Flow Management",
+      "zh": "高级流量管理",
+      "desc": "",
+      "ver": 9
+    },
+    "2536616489": {
+      "en": "[DLC+Vanilla]Travel Tube Anywhere",
+      "zh": "随处可建运输管道（本体+DLC）",
+      "desc": "",
+      "ver": 9
+    },
+    "1934934314": {
+      "en": "Advanced Generators",
+      "zh": "高级发电机",
+      "desc": "",
+      "ver": 9
+    },
+    "3303494244": {
+      "en": "Chain Tool",
+      "zh": "连锁工具",
+      "desc": "",
+      "ver": 9
+    },
+    "3096204182": {
+      "en": "Giga-watt Wire",
+      "zh": "千兆瓦电线",
+      "desc": "",
+      "ver": 9
+    },
+    "2765256496": {
+      "en": "AI Controlled Rockets (DLC)",
+      "zh": "AI 控制火箭（DLC）",
+      "desc": "",
+      "ver": 9
+    },
+    "2806200110": {
+      "en": "High Pressure Applications",
+      "zh": "高压应用",
+      "desc": "",
+      "ver": 9
+    },
+    "2554708805": {
+      "en": "Choose Neural Vacillator",
+      "zh": "选择神经振荡器",
+      "desc": "",
+      "ver": 9
+    },
+    "3513358591": {
+      "en": "Omnificia Asteroid",
+      "zh": "全能小行星",
+      "desc": "",
+      "ver": 9
+    },
+    "3231749807": {
+      "en": "Fast Door",
+      "zh": "快速门",
+      "desc": "",
+      "ver": 9
+    },
+    "2883096049": {
+      "en": "[Vanilla + DLC] Signs, Tags and Ribbons",
+      "zh": "标志、标签与丝带（本体+DLC）",
+      "desc": "",
+      "ver": 9
+    },
+    "2093302246": {
+      "en": "Airtight/Airlock Door With Half Door",
+      "zh": "带半门的密闭/气闸门",
+      "desc": "",
+      "ver": 9
+    },
+    "1729316811": {
+      "en": "Happy digging: Dwarf Edition",
+      "zh": "快乐挖掘：矮人版",
+      "desc": "",
+      "ver": 9
+    },
+    "2787598894": {
+      "en": "The Golden Throne (Buffed gold lavatories)",
+      "zh": "黄金王座（强化金马桶）",
+      "desc": "",
+      "ver": 9
+    },
+    "1861473661": {
+      "en": "Autosave Drag Fix",
+      "zh": "自动保存卡顿修复",
+      "desc": "",
+      "ver": 9
+    },
+    "2880433226": {
+      "en": "Grouped Resources",
+      "zh": "资源分组",
+      "desc": "",
+      "ver": 9
+    },
+    "3636360749": {
+      "en": "Auto Connect: Power",
+      "zh": "自动连接：电力",
+      "desc": "",
+      "ver": 9
+    },
+    "3746576803": {
+      "en": "Too Many Dupes",
+      "zh": "复制人太多了",
+      "desc": "",
+      "ver": 9
+    },
+    "2603191165": {
+      "en": "Deconstructable Mini-Pod",
+      "zh": "可拆除的迷你打印舱",
+      "desc": "",
+      "ver": 9
+    },
+    "1706080287": {
+      "en": "Show Industrial Machinery Tag",
+      "zh": "显示工业机械标签",
+      "desc": "",
+      "ver": 9
+    },
+    "2119934242": {
+      "en": "Advanced Space Cooler",
+      "zh": "高级太空冷却器",
+      "desc": "",
+      "ver": 9
+    },
+    "2018048391": {
+      "en": "SuperSmartBattery[Vanilla+DLC]",
+      "zh": "超级智能电池（本体+DLC）",
+      "desc": "",
+      "ver": 9
+    },
+    "2962220957": {
+      "en": "Modify Difficulty Settings",
+      "zh": "修改难度设置",
+      "desc": "",
+      "ver": 9
+    },
+    "3390581599": {
+      "en": "Decor Pack S - Winters Delight",
+      "zh": "装饰包S：冬日喜悦",
+      "desc": "",
+      "ver": 9
+    },
+    "2555723006": {
+      "en": "Rotate Buildings",
+      "zh": "旋转建筑",
+      "desc": "",
+      "ver": 9
+    },
+    "2818855295": {
+      "en": "Canned Food",
+      "zh": "罐头食品",
+      "desc": "",
+      "ver": 9
+    },
+    "3430682737": {
+      "en": "Voidria",
+      "zh": "虚空星",
+      "desc": "",
+      "ver": 9
+    },
+    "1730126196": {
+      "en": "Pipe Pressure Valve",
+      "zh": "管道压力阀",
+      "desc": "",
+      "ver": 9
+    },
+    "1989737447": {
+      "en": "Default Building Settings",
+      "zh": "默认建筑设置",
+      "desc": "",
+      "ver": 9
+    },
+    "1870540864": {
+      "en": "DraggableUI",
+      "zh": "可拖动界面",
+      "desc": "",
+      "ver": 9
+    },
+    "1706161210": {
+      "en": "Suit Docks Store 75kg Oxygen",
+      "zh": "服装存放处储存75kg氧气",
+      "desc": "",
+      "ver": 9
+    },
+    "1959130035": {
+      "en": "No Pointless Scrollbars",
+      "zh": "去除无意义滚动条",
+      "desc": "",
+      "ver": 9
+    },
+    "2169776807": {
+      "en": "Clarified Max Decor",
+      "zh": "显示最大装饰度",
+      "desc": "",
+      "ver": 9
+    },
+    "3462174357": {
+      "en": "Real Time Clock",
+      "zh": "实时时钟",
+      "desc": "",
+      "ver": 9
+    },
+    "3384457117": {
+      "en": "Instant Switch Toggle",
+      "zh": "瞬间开关切换",
+      "desc": "",
+      "ver": 9
+    },
+    "3749231019": {
+      "en": "Natural Construction - Tiles & Backwalls",
+      "zh": "自然建造：瓷砖与背景墙",
+      "desc": "",
+      "ver": 9
+    },
+    "3664750796": {
+      "en": "Grip Now Included",
+      "zh": "现已包含抓手",
+      "desc": "",
+      "ver": 9
+    },
+    "1818145851": {
+      "en": "Customize Plants",
+      "zh": "自定义植物",
+      "desc": "",
+      "ver": 9
+    },
+    "2462402015": {
+      "en": "Passive Gas Vent Input",
+      "zh": "被动式排气口输入",
+      "desc": "",
+      "ver": 9
+    },
+    "2032187035": {
+      "en": "Popup Control",
+      "zh": "弹窗控制",
+      "desc": "",
+      "ver": 9
+    },
+    "3586927171": {
+      "en": "Water Gate",
+      "zh": "水闸门",
+      "desc": "",
+      "ver": 9
+    },
+    "2593265755": {
+      "en": "Fan Tiles",
+      "zh": "风扇瓷砖",
+      "desc": "",
+      "ver": 9
+    },
+    "1909037839": {
+      "en": "Clean HUD",
+      "zh": "简洁HUD",
+      "desc": "",
+      "ver": 9
+    },
+    "2684601534": {
+      "en": "Dismantle the rocket",
+      "zh": "拆除火箭",
+      "desc": "",
+      "ver": 9
+    },
+    "3113986230": {
+      "en": "Wall Pumps - Fixed",
+      "zh": "墙壁泵（修复版）",
+      "desc": "",
+      "ver": 9
+    },
+    "2661907148": {
+      "en": "Chemical Processing: Industrial Overhaul Edition",
+      "zh": "化学加工：工业大修版",
+      "desc": "",
+      "ver": 9
+    },
+    "3405454008": {
+      "en": "Stats Unlimited Fixed",
+      "zh": "属性无限（修复版）",
+      "desc": "",
+      "ver": 9
+    },
+    "1981435171": {
+      "en": "Fan Tiles",
+      "zh": "风扇瓷砖",
+      "desc": "",
+      "ver": 10
+    },
+    "1967921388": {
+      "en": "Stock Bug Fix",
+      "zh": "原版Bug修复",
+      "desc": "",
+      "ver": 10
+    },
+    "2037089892": {
+      "en": "Trashcans",
+      "zh": "垃圾桶",
+      "desc": "",
+      "ver": 10
+    },
+    "2451195132": {
+      "en": "Insulated Radbolt Joint Plate",
+      "zh": "隔热辐射粒子接合板",
+      "desc": "",
+      "ver": 10
+    },
+    "3505882053": {
+      "en": "Better Wires",
+      "zh": "更好的电线",
+      "desc": "",
+      "ver": 10
+    },
+    "3145815349": {
+      "en": "Advanced Coolers",
+      "zh": "高级冷却器",
+      "desc": "",
+      "ver": 10
+    },
+    "2073611052": {
+      "en": "MiniBase",
+      "zh": "迷你基地",
+      "desc": "",
+      "ver": 10
+    },
+    "1885140949": {
+      "en": "Carbon Revolution",
+      "zh": "碳革命",
+      "desc": "",
+      "ver": 10
+    },
+    "1911094447": {
+      "en": "Any Starting Dupe",
+      "zh": "任意初始复制人",
+      "desc": "",
+      "ver": 10
+    },
+    "1717499632": {
+      "en": "Less Waste From Jetpacks",
+      "zh": "喷气背包更少浪费",
+      "desc": "",
+      "ver": 10
+    },
+    "1868495239": {
+      "en": "Huge Battery",
+      "zh": "巨型电池",
+      "desc": "",
+      "ver": 10
+    },
+    "1914501780": {
+      "en": "Food Supply Tooltips",
+      "zh": "食物供应提示",
+      "desc": "",
+      "ver": 10
+    },
+    "1899088142": {
+      "en": "Carousel [for older game versions]",
+      "zh": "旋转木马[旧版本]",
+      "desc": "",
+      "ver": 10
+    },
+    "2359640901": {
+      "en": "Rename Asteroids",
+      "zh": "重命名小行星",
+      "desc": "",
+      "ver": 10
+    },
+    "2053191586": {
+      "en": "New Infinite Sources[Stop updating]",
+      "zh": "新无限资源[停止更新]",
+      "desc": "",
+      "ver": 10
+    },
+    "2193798307": {
+      "en": "AutoHarvest",
+      "zh": "自动收获",
+      "desc": "",
+      "ver": 10
+    },
+    "2808978019": {
+      "en": "Hold Construction",
+      "zh": "暂停建造",
+      "desc": "",
+      "ver": 10
+    },
+    "2797484988": {
+      "en": "Portal Cube",
+      "zh": "传送门方块",
+      "desc": "",
+      "ver": 10
+    },
+    "2383900750": {
+      "en": "[Vanilla + DLC] Conveyor Rail Display",
+      "zh": "[原版+DLC]传送带显示",
+      "desc": "",
+      "ver": 10
+    },
+    "1913589787": {
+      "en": "Big Storage",
+      "zh": "大容量存储",
+      "desc": "",
+      "ver": 10
+    },
+    "3114318122": {
+      "en": "Travel Tube Crossing Ladder",
+      "zh": "跨梯运输管",
+      "desc": "",
+      "ver": 10
+    },
+    "1733560461": {
+      "en": "Meteor Defense Laser",
+      "zh": "流星防御激光",
+      "desc": "",
+      "ver": 10
+    },
+    "2277619848": {
+      "en": "No Sensor Limits",
+      "zh": "传感器无限制",
+      "desc": "",
+      "ver": 10
+    },
+    "1875446986": {
+      "en": "Bleachstone Refinery",
+      "zh": "漂白石精炼厂",
+      "desc": "",
+      "ver": 10
+    },
+    "1766302971": {
+      "en": "No Leaky Walls",
+      "zh": "不漏水的墙",
+      "desc": "",
+      "ver": 10
+    },
+    "1840237194": {
+      "en": "AlternateFastSpeed - 1x 5x 10x",
+      "zh": "备选快速速度-1x 5x 10x",
+      "desc": "",
+      "ver": 10
+    },
+    "2093080114": {
+      "en": "Unrestricted Transit Tubes",
+      "zh": "无限制运输管",
+      "desc": "",
+      "ver": 10
+    },
+    "3303976854": {
+      "en": "True Spices (texture mod)",
+      "zh": "真实香料（材质模组）",
+      "desc": "",
+      "ver": 10
+    },
+    "2713769536": {
+      "en": "Temperature Controller",
+      "zh": "温度控制器",
+      "desc": "",
+      "ver": 10
+    },
+    "2433887112": {
+      "en": "Workshop Profiles",
+      "zh": "工坊配置",
+      "desc": "",
+      "ver": 10
+    },
+    "1891350955": {
+      "en": "Puft Morphs",
+      "zh": "帕夫变种",
+      "desc": "",
+      "ver": 10
+    },
+    "1911357229": {
+      "en": "Diseases Restored",
+      "zh": "疾病恢复",
+      "desc": "",
+      "ver": 10
+    },
+    "1722760223": {
+      "en": "Reset Build Priority",
+      "zh": "重置建造优先级",
+      "desc": "",
+      "ver": 10
+    },
+    "3333197339": {
+      "en": "Priority Master // by @Ony 👾",
+      "zh": "优先级大师 // by @Ony 👾",
+      "desc": "",
+      "ver": 10
+    },
+    "2794010196": {
+      "en": "Dumping Sign",
+      "zh": "倾倒标志",
+      "desc": "",
+      "ver": 10
+    },
+    "1735543242": {
+      "en": "Stop Sublimation While In Storage",
+      "zh": "储存时停止升华",
+      "desc": "",
+      "ver": 10
+    },
+    "3582340906": {
+      "en": "Buildable Natural Tile – Fix",
+      "zh": "可建造自然砖块-修复",
+      "desc": "",
+      "ver": 10
+    },
+    "2897886291": {
+      "en": "Sweep Zones",
+      "zh": "清扫区域",
+      "desc": "",
+      "ver": 10
+    },
+    "2432751162": {
+      "en": "Wild Planter Box",
+      "zh": "野生种植箱",
+      "desc": "",
+      "ver": 10
+    },
+    "1879993030": {
+      "en": "Repeat Last Build // by @Ony 👾",
+      "zh": "重复上次建造 // by @Ony 👾",
+      "desc": "",
+      "ver": 10
+    },
+    "2381541381": {
+      "en": "Egg Cryopreservation",
+      "zh": "蛋冷冻保存",
+      "desc": "",
+      "ver": 10
+    },
+    "1991239137": {
+      "en": "Micro Transformer",
+      "zh": "微型变压器",
+      "desc": "",
+      "ver": 10
+    },
+    "1872801058": {
+      "en": "Raincheck (Printing Pod Time Refund)",
+      "zh": "延期（打印舱时间返还）",
+      "desc": "",
+      "ver": 10
+    },
+    "1946209956": {
+      "en": "Fashionistic",
+      "zh": "时尚达人",
+      "desc": "",
+      "ver": 10
+    },
+    "3755915137": {
+      "en": "Fast Insulated Self Sealing AirLock Continued",
+      "zh": "快速隔热自封气闸-续",
+      "desc": "",
+      "ver": 10
+    },
+    "1737690640": {
+      "en": "High Flow Storage",
+      "zh": "高流量存储",
+      "desc": "",
+      "ver": 10
+    },
+    "2836891707": {
+      "en": "AutomaticMetalRefinery",
+      "zh": "自动金属精炼厂",
+      "desc": "",
+      "ver": 10
+    },
+    "2562813586": {
+      "en": "Custom Generators",
+      "zh": "自定义发电机",
+      "desc": "",
+      "ver": 10
+    },
+    "1737903327": {
+      "en": "DisplayAllTemps",
+      "zh": "显示所有温度",
+      "desc": "",
+      "ver": 10
+    },
+    "2732972618": {
+      "en": "Clean Deconstruction",
+      "zh": "清洁拆除",
+      "desc": "",
+      "ver": 10
+    },
+    "3284635963": {
+      "en": "Mods Presets Organizer (MPOrganizer) // by @Ony 👾",
+      "zh": "模组预设管理器 // by @Ony 👾",
+      "desc": "",
+      "ver": 10
+    },
+    "2883629440": {
+      "en": "Dupes Engineering",
+      "zh": "复制人工程",
+      "desc": "",
+      "ver": 10
+    },
+    "2151864710": {
+      "en": "Pip Morphs",
+      "zh": "树鼠变种",
+      "desc": "",
+      "ver": 10
+    },
+    "3305595229": {
+      "en": "Build Over Plants",
+      "zh": "在植物上建造",
+      "desc": "",
+      "ver": 10
+    },
+    "1797345263": {
+      "en": "Neon Eden",
+      "zh": "霓虹伊甸",
+      "desc": "",
+      "ver": 11
+    },
+    "2761462871": {
+      "en": "Rover's Recharger",
+      "zh": "漫游者充电器",
+      "desc": "",
+      "ver": 11
+    },
+    "2013164217": {
+      "en": "System Clock",
+      "zh": "系统时钟",
+      "desc": "",
+      "ver": 11
+    },
+    "1703400426": {
+      "en": "Debug Does Not Discover Map",
+      "zh": "调试不揭示地图",
+      "desc": "",
+      "ver": 11
+    },
+    "3734826909": {
+      "en": "Search Overlay (Material Search Overlay)",
+      "zh": "搜索覆盖层（材料搜索）",
+      "desc": "",
+      "ver": 11
+    },
+    "2557346794": {
+      "en": "Sharing Is Caring",
+      "zh": "分享即关怀",
+      "desc": "",
+      "ver": 11
+    },
+    "2836853288": {
+      "en": "AutomaticDesalinator",
+      "zh": "自动脱盐器",
+      "desc": "",
+      "ver": 11
+    },
+    "2834936494": {
+      "en": "Forbid Items",
+      "zh": "禁用物品",
+      "desc": "",
+      "ver": 11
+    },
+    "1938117526": {
+      "en": "Mechanics Station",
+      "zh": "机械站",
+      "desc": "",
+      "ver": 11
+    },
+    "2263396355": {
+      "en": "Drecko Morphs",
+      "zh": "毛鳞壁虎变种",
+      "desc": "",
+      "ver": 11
+    },
+    "1992978572": {
+      "en": "Deconstruct Only Buildings",
+      "zh": "仅拆除建筑",
+      "desc": "",
+      "ver": 11
+    },
+    "3837112063": {
+      "en": "Moono",
+      "zh": "月诺",
+      "desc": "",
+      "ver": 11
+    },
+    "3164212090": {
+      "en": "Build Menu Search Quick Select Hotkeys",
+      "zh": "建造菜单搜索与快速选择热键",
+      "desc": "",
+      "ver": 11
+    },
+    "2627472154": {
+      "en": "IceBox",
+      "zh": "冰箱",
+      "desc": "",
+      "ver": 11
+    },
+    "3743010929": {
+      "en": "Omnificia II",
+      "zh": "万物工坊 II",
+      "desc": "",
+      "ver": 11
+    },
+    "3286559448": {
+      "en": "Bubbles Bathtub",
+      "zh": "泡泡浴缸",
+      "desc": "",
+      "ver": 11
+    },
+    "2893508694": {
+      "en": "Food Poisoning Dies In Pure Water",
+      "zh": "食物中毒在纯水中消亡",
+      "desc": "",
+      "ver": 11
+    },
+    "1834180425": {
+      "en": "Hyper Reservoirs (Vanilla/DLC)",
+      "zh": "超级水库（原版/DLC）",
+      "desc": "",
+      "ver": 11
+    },
+    "3382061617": {
+      "en": "MiniBase Forever Edition",
+      "zh": "迷你基地永久版",
+      "desc": "",
+      "ver": 11
+    },
+    "3024728464": {
+      "en": "Extended Building Width",
+      "zh": "扩展建筑宽度",
+      "desc": "",
+      "ver": 11
+    },
+    "2982985962": {
+      "en": "Auto Suit Delivery",
+      "zh": "自动送服",
+      "desc": "",
+      "ver": 11
+    },
+    "2350553957": {
+      "en": "Smelter",
+      "zh": "熔炉",
+      "desc": "",
+      "ver": 11
+    },
+    "1938747693": {
+      "en": "Thermal Interface Plate",
+      "zh": "热界面板",
+      "desc": "",
+      "ver": 11
+    },
+    "1716259377": {
+      "en": "Power Tweaks",
+      "zh": "电力调整",
+      "desc": "",
+      "ver": 11
+    },
+    "2840104621": {
+      "en": "Scan & Relay Satellites (DLC)",
+      "zh": "扫描中继卫星（DLC）",
+      "desc": "",
+      "ver": 11
+    },
+    "3536603467": {
+      "en": "Random Clothes",
+      "zh": "随机服装",
+      "desc": "",
+      "ver": 11
+    },
+    "2852279246": {
+      "en": "Rebuild Tiles",
+      "zh": "重建砖块",
+      "desc": "",
+      "ver": 11
+    },
+    "2778941969": {
+      "en": "Better Farming Effects and Tweaks",
+      "zh": "更好的农业效果与调整",
+      "desc": "",
+      "ver": 11
+    },
+    "1885249412": {
+      "en": "Adjustable Transformers",
+      "zh": "可调变压器",
+      "desc": "",
+      "ver": 11
+    },
+    "2191194318": {
+      "en": "WheezeWort without Phosphorite",
+      "zh": "无磷矿的芳香百合",
+      "desc": "",
+      "ver": 11
+    },
+    "2607620648": {
+      "en": "Mismatched Wire Finder",
+      "zh": "错配电线查找器",
+      "desc": "",
+      "ver": 11
+    },
+    "1887236601": {
+      "en": "Favorite Buildings ⭐ Custom Key Bindings // by @Ony 👾",
+      "zh": "收藏建筑 ⭐ 自定义快捷键 // by @Ony 👾",
+      "desc": "",
+      "ver": 11
+    },
+    "2820896505": {
+      "en": "Extended Bridges Fix - Bring Order To Your Factory",
+      "zh": "扩展桥修复 - 让工厂井然有序",
+      "desc": "",
+      "ver": 11
+    },
+    "3160195957": {
+      "en": "Paint your Pipes & Wires",
+      "zh": "给管道和电线刷色",
+      "desc": "",
+      "ver": 11
+    },
+    "3385429972": {
+      "en": "More Bionics",
+      "zh": "更多仿生人",
+      "desc": "",
+      "ver": 11
+    },
+    "2919833683": {
+      "en": "Single Asteroid Clusters",
+      "zh": "单小行星群",
+      "desc": "",
+      "ver": 11
+    },
+    "2119775064": {
+      "en": "Advanced Liquid Cooler",
+      "zh": "高级液体冷却器",
+      "desc": "",
+      "ver": 11
+    },
+    "2982311017": {
+      "en": "Reverse Bridges",
+      "zh": "反向桥",
+      "desc": "",
+      "ver": 11
+    },
+    "3797420331": {
+      "en": "On-Demand Production",
+      "zh": "按需生产",
+      "desc": "",
+      "ver": 11
+    },
+    "2014558219": {
+      "en": "Automation Expanded",
+      "zh": "自动化扩展",
+      "desc": "",
+      "ver": 11
+    },
+    "2020793956": {
+      "en": "Pacu Morphs",
+      "zh": "帕库鱼变种",
+      "desc": "",
+      "ver": 11
+    },
+    "3358334623": {
+      "en": "Mineral Processing - Mining",
+      "zh": "矿物加工 - 采矿",
+      "desc": "",
+      "ver": 11
+    },
+    "1810801031": {
+      "en": "Ethanol Geyser",
+      "zh": "乙醇间歇泉",
+      "desc": "",
+      "ver": 11
+    },
+    "3486175417": {
+      "en": "1000TLargeStorageLocker",
+      "zh": "1000 吨大容量储物柜",
+      "desc": "",
+      "ver": 11
+    },
+    "2042663291": {
+      "en": "Configurable Sweepy",
+      "zh": "可配置清扫机",
+      "desc": "",
+      "ver": 11
+    },
+    "3560856988": {
+      "en": "POIs Now Included",
+      "zh": "现在包含遗迹点",
+      "desc": "",
+      "ver": 11
+    },
+    "3609497409": {
+      "en": "Rendezvous Table",
+      "zh": "交谊桌",
+      "desc": "",
+      "ver": 11
+    },
+    "2844433909": {
+      "en": "Safe Autosave",
+      "zh": "安全自动保存",
+      "desc": "",
+      "ver": 11
+    },
+    "2616068109": {
+      "en": "No Suit Wear",
+      "zh": "宇航服不磨损",
+      "desc": "",
+      "ver": 11
+    },
+    "3612606893": {
+      "en": "Filterable Auto-Compost",
+      "zh": "可筛选自动堆肥",
+      "desc": "",
+      "ver": 11
+    },
+    "1852077143": {
+      "en": "Lightning fast Menus",
+      "zh": "极速菜单",
+      "desc": "",
+      "ver": 11
+    },
+    "1820831167": {
+      "en": "Laser Turret (Vanilla/DLC)",
+      "zh": "激光炮塔（原版/DLC）",
+      "desc": "",
+      "ver": 11
+    },
+    "3544371748": {
+      "en": "Splitters MK II",
+      "zh": "分流器 MK II",
+      "desc": "",
+      "ver": 11
+    },
+    "2825634502": {
+      "en": "Gambling Machine",
+      "zh": "赌博机",
+      "desc": "",
+      "ver": 11
     }
   }
 }
