@@ -1,2347 +1,2947 @@
 {
-  "schema": 1,
-  "version": 11,
-  "updated": "2026-11-30",
-  "entries": {
-    "1717463209": {
-      "en": "Bigger Camera Zoom Out",
-      "zh": "更大的镜头缩放",
-      "desc": "允许把镜头拉得更远，并可滚动到地图边缘，无需调试或截图模式。",
-      "ver": 1
-    },
-    "1725950119": {
-      "en": "No Long Commutes",
-      "zh": "免长途通勤",
-      "desc": "完全禁用“长途通勤”通知。",
-      "ver": 1
-    },
-    "1838445101": {
-      "en": "DGSM  - Duplicants Generation Settings Manager // by @Ony 👾",
-      "zh": "复制人生成设置管理器",
-      "desc": "自定义初始复制人的特质、属性和压力反应，免去反复重开。",
-      "ver": 1
-    },
-    "1855163252": {
-      "en": "Falling Sand",
-      "zh": "落沙挖掘",
-      "desc": "自动对会掉落的沙子、雪、风化岩等不稳定方块下达挖掘指令。",
-      "ver": 1
-    },
-    "1863428350": {
-      "en": "Sweep By Type",
-      "zh": "按类型清扫",
-      "desc": "给“清扫”工具增加按物品类型筛选的功能。",
-      "ver": 1
-    },
-    "1867707267": {
-      "en": "Fast Save",
-      "zh": "快速保存",
-      "desc": "精简存档数据，加快保存、读取和自动保存，后期最多提速约 50%。",
-      "ver": 1
-    },
-    "1878896484": {
-      "en": "Better Automation Overlay",
-      "zh": "更好的自动化概览",
-      "desc": "增强自动化概览：设置标签、固定端口，不改变自动化逻辑。",
-      "ver": 1
-    },
-    "1960947963": {
-      "en": "Better Info Cards",
-      "zh": "更好的信息卡",
-      "desc": "重做信息卡，支持分组、更多卡片和更清晰的物品信息。",
-      "ver": 1
-    },
-    "1960996649": {
-      "en": "Show Building Ranges",
-      "zh": "显示建筑范围",
-      "desc": "选中或放置建筑时显示其作用范围。",
-      "ver": 1
-    },
-    "2018291283": {
-      "en": "Mod Updater",
-      "zh": "模组更新器",
-      "desc": "自动把创意工坊模组更新到最新版本，解决缓存导致的旧版本问题。",
-      "ver": 1
-    },
-    "2047308624": {
-      "en": "No Manual Delivery",
-      "zh": "禁用人工搬运",
-      "desc": "禁止复制人手动搬运材料，交给运输系统自动供应。",
-      "ver": 1
-    },
-    "2077848080": {
-      "en": "Rocket Calculator",
-      "zh": "火箭计算器",
-      "desc": "按当前太空目的地计算氧化剂/燃料用量，并显示火箭最远航程。",
-      "ver": 1
-    },
-    "2435244304": {
-      "en": "Blueprints fixed",
-      "zh": "蓝图修复",
-      "desc": "修复并恢复蓝图功能，可复制粘贴建筑与挖掘/建造指令。",
-      "ver": 1
-    },
-    "2493100777": {
-      "en": "Pip Plant Overlay",
-      "zh": "树鼠种植概览",
-      "desc": "显示树鼠可以种植种子的位置，并解释不能种的原因。",
-      "ver": 1
-    },
-    "2667816955": {
-      "en": "Move This Here",
-      "zh": "移到这里",
-      "desc": "增加“移到这里”工具，可按指定数量搬运资源、液体和气体。",
-      "ver": 1
-    },
-    "2721654252": {
-      "en": "Demolish Neutronium",
-      "zh": "拆除中子质",
-      "desc": "允许用挖掘指令拆除中子质方块。",
-      "ver": 1
-    },
-    "2856555858": {
-      "en": "Duplicant Stat Selector [DSS]",
-      "zh": "复制人属性选择器",
-      "desc": "在开局时自定义复制人的数量、特质和兴趣。",
-      "ver": 1
-    },
-    "2859877461": {
-      "en": "Moveable Printing Pods",
-      "zh": "可移动打印舱",
-      "desc": "允许拆除并重建打印舱和迷你打印舱。",
-      "ver": 1
-    },
-    "3007505281": {
-      "en": "MovableFeatures 位移信标",
-      "zh": "位移信标",
-      "desc": "为部分不可移动设施增加“移动到”按钮。",
-      "ver": 1
-    },
-    "3120193648": {
-      "en": "Debug Buttons",
-      "zh": "调试按钮",
-      "desc": "增加快捷按钮，一键开启调试模式。",
-      "ver": 1
-    },
-    "3374671941": {
-      "en": "U&F-Translate Fix 翻译修正",
-      "zh": "翻译修正",
-      "desc": "修复并改进游戏内翻译显示。",
-      "ver": 1
-    },
-    "3477214095": {
-      "en": "Auto Drop Gas Bottler Filler and Liquid Filler",
-      "zh": "自动掉落装瓶器与液体灌装机",
-      "desc": "自动把装瓶器和液体灌装机装满后掉落，可开关。",
-      "ver": 1
-    },
-    "3843914778": {
-      "en": "Better Info Cards [AI FIX]",
-      "zh": "更好的信息卡 [AI 修复]",
-      "desc": "更好的信息卡的修复/兼容版本。",
-      "ver": 1
-    },
-    "3845777362": {
-      "en": "模组汉化补译包（Mod Translation Pack）",
-      "zh": "模组汉化补译包",
-      "desc": "为部分创意工坊模组补充或校订简体中文标题与描述。",
-      "ver": 1
-    },
-    "1893887916": {
-      "en": "Research Queue",
-      "zh": "研究队列",
-      "desc": "可把多项科技按顺序加入研究队列，支持跨分类；按住 Shift 点击科技会自动加入其前置科技。",
-      "ver": 1
-    },
-    "1868454866": {
-      "en": "No Drop // by @Ony 👾",
-      "zh": "不再掉落",
-      "desc": "复制人爬梯时喘气不再丢下携带的资源，会走到合适位置再放下。",
-      "ver": 1
-    },
-    "1881925531": {
-      "en": "Queue for Sinks",
-      "zh": "洗手台排队",
-      "desc": "洗手池、洗手台、消毒站等厕卫建筑繁忙时，复制人会自动排队等候。",
-      "ver": 1
-    },
-    "1879935708": {
-      "en": "select last care package",
-      "zh": "上次补给包刷新",
-      "desc": "刷新选人界面默认出现上次打印的补给包，同时保留刷新选人功能。",
-      "ver": 1
-    },
-    "2002421412": {
-      "en": "Customizable Speed",
-      "zh": "自定义速度",
-      "desc": "在模组菜单里直接调整游戏速度，无需切换模组或重启游戏（需重载存档）。",
-      "ver": 1
-    },
-    "2094698134": {
-      "en": "Airlock Door",
-      "zh": "气闸门",
-      "desc": "新增完全隔绝气体与液体的气闸门，复制人通过时两侧不会交换物质。",
-      "ver": 1
-    },
-    "1737859934": {
-      "en": "GasOverlay",
-      "zh": "气体概览",
-      "desc": "用不同颜色显示每种气体及其压力，默认按 F1 切换。",
-      "ver": 1
-    },
-    "1703611962": {
-      "en": "Bigger Building Menu",
-      "zh": "更大的建造菜单",
-      "desc": "把建筑分类的最大高度从 5 行提升到 8 行，减少滚动。",
-      "ver": 1
-    },
-    "1717526174": {
-      "en": "Plan Buildings Without Materials",
-      "zh": "无材料规划建造",
-      "desc": "允许用尚未拥有但已发现的材料下达建造订单，方便提前规划。",
-      "ver": 1
-    },
-    "1737893485": {
-      "en": "ChainedDeconstruction",
-      "zh": "连锁拆除",
-      "desc": "拆除一个已标记建筑时，自动拆除与之相连的同类建筑。",
-      "ver": 1
-    },
-    "2567122431": {
-      "en": "Waste Not, Want Not",
-      "zh": "不浪费不短缺",
-      "desc": "让复制人优先吃快变质的食物，并给冰箱和口粮箱增加新鲜度限制滑条。",
-      "ver": 1
-    },
-    "1706181611": {
-      "en": "Geyser Calculated Average Output Tooltip",
-      "zh": "间歇泉平均产量提示",
-      "desc": "在间歇泉提示中显示计入休眠期的平均产量，需先分析该间歇泉。",
-      "ver": 1
-    },
-    "1843965353": {
-      "en": "Mod Manager // by @Ony 👾",
-      "zh": "模组管理器",
-      "desc": "更全面地管理模组，检查并强制更新创意工坊模组。",
-      "ver": 1
-    },
-    "2815406414": {
-      "en": "True Tiles (texture mod)",
-      "zh": "真实瓷砖（材质）",
-      "desc": "把瓷砖外观替换为更真实的材质纹理。",
-      "ver": 1
-    },
-    "1833427385": {
-      "en": "WGSM - World Generation Settings Manager // by @Ony 👾",
-      "zh": "世界生成设置管理器",
-      "desc": "控制新世界生成哪些特质，免去反复重开刷图。",
-      "ver": 1
-    },
-    "1822160024": {
-      "en": "Wounded Go To Med Bed",
-      "zh": "伤员自动就医",
-      "desc": "受伤复制人自动前往可用医疗床，可用滑条控制触发血量。",
-      "ver": 1
-    },
-    "1854704869": {
-      "en": "Crack Reacher",
-      "zh": "缝隙可达",
-      "desc": "让复制人能挖掘并建造 4 格高房间的顶部与天花板。",
-      "ver": 1
-    },
-    "1715248368": {
-      "en": "[Vanilla + DLC] Deconstructable POI Props",
-      "zh": "可拆除遗迹道具",
-      "desc": "允许拆除所有遗迹（POI）装饰道具。",
-      "ver": 1
-    },
-    "2781902332": {
-      "en": "Element Captured Capsule",
-      "zh": "元素捕获胶囊",
-      "desc": "新增 5 种可建造胶囊，爆炸后捕获周围元素。",
-      "ver": 1
-    },
-    "1814341183": {
-      "en": "Blueprints",
-      "zh": "蓝图",
-      "desc": "复制粘贴建筑区域，并自动放置建造与挖掘命令。",
-      "ver": 1
-    },
-    "1832319118": {
-      "en": "Suppress Notifications",
-      "zh": "通知抑制",
-      "desc": "一键隐藏指定对象的警报、状态和伤害条。",
-      "ver": 1
-    },
-    "2997749628": {
-      "en": "Multiplayer Mod (Alpha)",
-      "zh": "多人联机（测试版）",
-      "desc": "多名玩家共同控制同一殖民地。",
-      "ver": 1
-    },
-    "1937854017": {
-      "en": "Clean Floors",
-      "zh": "干净地板",
-      "desc": "隐藏地板中间和角落的装饰碎片，让地面更整洁。",
-      "ver": 1
-    },
-    "1718888149": {
-      "en": "Better Air Filters",
-      "zh": "更好的空气过滤器",
-      "desc": "空气过滤器可以旋转，并能贴墙或天花板安装。",
-      "ver": 1
-    },
-    "1874600082": {
-      "en": "Efficient Supply",
-      "zh": "高效供应",
-      "desc": "优化供应任务，优先搬运大批量材料，减少往返。",
-      "ver": 1
-    },
-    "2590260868": {
-      "en": "Smart Drag Tool",
-      "zh": "智能拖拽工具",
-      "desc": "拖拽取消、拆除、挖掘时在屏幕上常驻显示宽高与格数。",
-      "ver": 1
-    },
-    "2634633299": {
-      "en": "[Vanilla + DLC] Combined Conduit Display",
-      "zh": "组合管道显示",
-      "desc": "在对应概览开启时，把管道、轨道与电线移到前景，方便查看连接关系。",
-      "ver": 3
-    },
-    "1848884654": {
-      "en": "Pliers",
-      "zh": "钳子",
-      "desc": "不用拆除就能断开或重连管线与电线的工具；官方已吸收类似功能。",
-      "ver": 3
-    },
-    "1928837153": {
-      "en": "Sandbox Tools",
-      "zh": "沙盒工具",
-      "desc": "增强沙盒模式：给拆除工具加过滤器，并给生成器增加更多选项。",
-      "ver": 3
-    },
-    "1907780517": {
-      "en": "Starmap Queue",
-      "zh": "星图队列",
-      "desc": "发现星图目的地后，自动为望远镜选择下一个研究目标。",
-      "ver": 3
-    },
-    "1840755803": {
-      "en": "Buildable Natural Tile",
-      "zh": "可建造自然砖块",
-      "desc": "允许建造任意固体元素的自然砖块，可配置，支持 DLC。",
-      "ver": 3
-    },
-    "3468585385": {
-      "en": "Blueprints Expanded",
-      "zh": "蓝图扩展",
-      "desc": "改进版蓝图模组，支持设置迁移与材料替换。",
-      "ver": 3
-    },
-    "1766168866": {
-      "en": "Half Door",
-      "zh": "半格门",
-      "desc": "只有半格大小的气闸门，造价与耗电减半，其余机制不变。",
-      "ver": 3
-    },
-    "1872111766": {
-      "en": "Favorite Resources // by @Ony 👾",
-      "zh": "收藏资源",
-      "desc": "只显示你真正关心的资源，并带图标，减少资源列表杂乱。",
-      "ver": 3
-    },
-    "1885337332": {
-      "en": "bottle emptier extend",
-      "zh": "瓶装倾倒器扩展",
-      "desc": "扩展瓶装液体倾倒器的功能。",
-      "ver": 3
-    },
-    "2054432034": {
-      "en": "Insulated Door",
-      "zh": "隔热门",
-      "desc": "新增隔热门，减少门两侧的热量交换。",
-      "ver": 3
-    },
-    "1863275516": {
-      "en": "Smart Mop // by @Ony 👾",
-      "zh": "智能拖把",
-      "desc": "一键对相邻所有地块下达拖地命令；按住 Shift 仍可单格拖地。",
-      "ver": 3
-    },
-    "1717999057": {
-      "en": "Dup Stats Configurator",
-      "zh": "复制人属性配置器",
-      "desc": "提供大量复制人生成设置，保持原版平衡，免去反复重随。",
-      "ver": 3
-    },
-    "3557584850": {
-      "en": "Ronivan's Legacy - Industrial Revolution",
-      "zh": "Ronivan 遗产：工业革命",
-      "desc": "纪念已故模组作者 Ronivan 的大型工业内容扩展。",
-      "ver": 3
-    },
-    "2527442674": {
-      "en": "Full Miner Yield",
-      "zh": "采矿全额产出",
-      "desc": "挖矿时获得完整资源产出，而不是原版的减半。",
-      "ver": 3
-    },
-    "1717534457": {
-      "en": "Wallpaper",
-      "zh": "壁纸",
-      "desc": "廉价的干墙式装饰建筑，可自由铺贴。",
-      "ver": 3
-    },
-    "1708823360": {
-      "en": "Flow Splitters",
-      "zh": "流量分离器",
-      "desc": "新增液体与气体分离器，把输入包一分为二同时送往两个输出。",
-      "ver": 3
-    },
-    "1735550356": {
-      "en": "Self-sealing Airlocks",
-      "zh": "自密封气闸",
-      "desc": "气闸设为自动时，阻止气体、液体和固体穿过门口。",
-      "ver": 3
-    },
-    "3179880371": {
-      "en": "The Capsules 2.0",
-      "zh": "胶囊 2.0",
-      "desc": "提供可装载复制人或物品的胶囊建筑，2.0 为独立版本。",
-      "ver": 3
-    },
-    "2128885110": {
-      "en": "AI Improvements",
-      "zh": "AI 改进",
-      "desc": "让复制人更聪明，减少卡住与无谓死亡。",
-      "ver": 3
-    },
-    "2552175137": {
-      "en": "Speed Control 202107",
-      "zh": "速度控制 202107",
-      "desc": "可配置游戏速度（1x/3x/10x 等）的速度控制模组更新版。",
-      "ver": 3
-    },
-    "3630759126": {
-      "en": "ONI Together: A Multiplayer Mod",
-      "zh": "ONI Together：多人联机",
-      "desc": "多名玩家共同控制同一个殖民地，支持 Steam 联机。",
-      "ver": 3
-    },
-    "2789182100": {
-      "en": "More Marble Sculptures",
-      "zh": "更多大理石雕塑",
-      "desc": "新增 14 件大理石雕塑，其中 12 件为大师级、1 件抽象。",
-      "ver": 3
-    },
-    "2947429297": {
-      "en": "Cluster Generation Manager [Vanilla/DLC]",
-      "zh": "星群生成管理器",
-      "desc": "精细控制星图生成：逐项调整星图上的资源与地点。",
-      "ver": 3
-    },
-    "1861107947": {
-      "en": "Customize Geyser",
-      "zh": "自定义间歇泉",
-      "desc": "添加或编辑各种间歇泉、喷口与火山，支持已有存档。",
-      "ver": 3
-    },
-    "1907824546": {
-      "en": "Butcher & Fishing Stations",
-      "zh": "屠宰与钓鱼站",
-      "desc": "新增屠宰站与钓鱼站，让牧场主控制数量并处理多余小动物。",
-      "ver": 3
-    },
-    "2086704949": {
-      "en": "Squirrel Wheel",
-      "zh": "松鼠轮",
-      "desc": "给树鼠增加可玩耍的松鼠轮建筑。",
-      "ver": 3
-    },
-    "2968583663": {
-      "en": "Pipe Flow Overlay",
-      "zh": "管道流量概览",
-      "desc": "在液体/气体/运输概览中显示流向箭头，帮助排查管道问题。",
-      "ver": 3
-    },
-    "2415088657": {
-      "en": "Enable achievements",
-      "zh": "启用成就",
-      "desc": "存档开过调试或损坏导致成就不可用时，用此模组重新启用成就。",
-      "ver": 3
-    },
-    "1845579729": {
-      "en": "Wall Pumps and Vents",
-      "zh": "墙壁泵与通风口",
-      "desc": "新增可当作墙壁使用的小型液体泵、气体泵与通风口。",
-      "ver": 3
-    },
-    "2051059692": {
-      "en": "Tiny Door",
-      "zh": "迷你门",
-      "desc": "只有一格大小的门，适合紧凑布局。",
-      "ver": 3
-    },
-    "1887986467": {
-      "en": "Smart Pumps",
-      "zh": "智能泵",
-      "desc": "新增三种后期泵，在特定场景下高效、精确地输送液体与气体。",
-      "ver": 3
-    },
-    "2549472747": {
-      "en": "Remove Sandbox Lock Mode",
-      "zh": "移除沙盒锁定",
-      "desc": "随时开关沙盒模式，移除“沙盒模式不能解锁成就”等限制。",
-      "ver": 3
-    },
-    "1737603705": {
-      "en": "FreeCamera",
-      "zh": "自由相机",
-      "desc": "无需调试模式即可把镜头移出地图边界，并缩小查看全图。",
-      "ver": 3
-    },
-    "1859560108": {
-      "en": "Simpler Pip Plant Rule (Vanilla/DLC)",
-      "zh": "简化树鼠种植规则",
-      "desc": "调整树鼠种植判定半径与最大数量，让种植规则更直观。",
-      "ver": 3
-    },
-    "2618339179": {
-      "en": "Freezer",
-      "zh": "冷冻柜",
-      "desc": "新增冷冻柜建筑，把食物保存在 -19°C 的深度冷冻状态。",
-      "ver": 3
-    },
-    "2732419691": {
-      "en": "Sealed Pump",
-      "zh": "密封手压泵",
-      "desc": "新增密封手压泵，阻止液体和气体进入，不与原版手压泵冲突。",
-      "ver": 3
-    },
-    "1732501619": {
-      "en": "Decor Lights",
-      "zh": "装饰灯",
-      "desc": "新增四种装饰灯：盐灯等，提供装饰度与照明。",
-      "ver": 3
-    },
-    "1866754178": {
-      "en": "Drains",
-      "zh": "排水口",
-      "desc": "",
-      "ver": 4
-    },
-    "1932765859": {
-      "en": "schedule shift",
-      "zh": "排班偏移",
-      "desc": "",
-      "ver": 4
-    },
-    "3369089274": {
-      "en": "Convenient Scheduling",
-      "zh": "便捷排班",
-      "desc": "",
-      "ver": 4
-    },
-    "2537508393": {
-      "en": "Immigrants Reroll",
-      "zh": "移民重抽",
-      "desc": "",
-      "ver": 4
-    },
-    "2551341883": {
-      "en": "Auto-Eject",
-      "zh": "自动弹出",
-      "desc": "",
-      "ver": 4
-    },
-    "2921809973": {
-      "en": "Backwalls",
-      "zh": "背景墙",
-      "desc": "",
-      "ver": 4
-    },
-    "2348079481": {
-      "en": "[Vanilla + DLC] Rooms Expanded",
-      "zh": "房间扩展",
-      "desc": "",
-      "ver": 4
-    },
-    "1872885565": {
-      "en": "No Research Alerts",
-      "zh": "无研究提示",
-      "desc": "",
-      "ver": 4
-    },
-    "1843647561": {
-      "en": "Settings Change Tool",
-      "zh": "设置批量修改工具",
-      "desc": "",
-      "ver": 4
-    },
-    "1706075206": {
-      "en": "Steel Ladder",
-      "zh": "钢梯",
-      "desc": "",
-      "ver": 4
-    },
-    "1704376369": {
-      "en": "Buildable POI Props",
-      "zh": "可建造遗迹道具",
-      "desc": "",
-      "ver": 4
-    },
-    "2722663035": {
-      "en": "Replace Floors",
-      "zh": "替换地板",
-      "desc": "",
-      "ver": 4
-    },
-    "2208398090": {
-      "en": "Traffic Visualizer",
-      "zh": "交通可视化",
-      "desc": "",
-      "ver": 4
-    },
-    "1983504552": {
-      "en": "Thermal Tooltips",
-      "zh": "热学提示",
-      "desc": "",
-      "ver": 4
-    },
-    "3172734005": {
-      "en": "Dupery Fixed",
-      "zh": "复制人性格修复",
-      "desc": "",
-      "ver": 4
-    },
-    "2542160819": {
-      "en": "Self-sealing Airlocks Revived",
-      "zh": "自密封气闸复活",
-      "desc": "",
-      "ver": 4
-    },
-    "1910961538": {
-      "en": "Aquatic Farm",
-      "zh": "水生农场",
-      "desc": "",
-      "ver": 4
-    },
-    "1872105871": {
-      "en": "Drywall Hides Pipes",
-      "zh": "干墙藏管",
-      "desc": "",
-      "ver": 4
-    },
-    "1897096779": {
-      "en": "Research Manager // by @Ony 👾",
-      "zh": "研究经理 // 作者：@Ony 👾",
-      "desc": "",
-      "ver": 4
-    },
-    "3130257075": {
-      "en": "Reveal Map",
-      "zh": "揭示地图",
-      "desc": "",
-      "ver": 4
-    },
-    "2982316671": {
-      "en": "Planning Tool",
-      "zh": "规划工具",
-      "desc": "",
-      "ver": 4
-    },
-    "2600818338": {
-      "en": "Material Selection Properties",
-      "zh": "材料属性选择",
-      "desc": "",
-      "ver": 4
-    },
-    "1703606095": {
-      "en": "Algae Grower",
-      "zh": "藻类种植器",
-      "desc": "",
-      "ver": 4
-    },
-    "1739635014": {
-      "en": "MaterialColor",
-      "zh": "材料着色",
-      "desc": "",
-      "ver": 4
-    },
-    "2012810337": {
-      "en": "Stairs",
-      "zh": "楼梯",
-      "desc": "",
-      "ver": 4
-    },
-    "2229356245": {
-      "en": "Germicidal UV Lamps",
-      "zh": "杀菌紫外线灯",
-      "desc": "",
-      "ver": 4
-    },
-    "1831438994": {
-      "en": "Critter Inventory",
-      "zh": "小动物清单",
-      "desc": "",
-      "ver": 4
-    },
-    "2660131829": {
-      "en": "Decor Pack I - Classy Glass",
-      "zh": "装饰包 I - 优雅玻璃",
-      "desc": "",
-      "ver": 4
-    },
-    "3231839363": {
-      "en": "Fast Insulated Self Sealing AirLock",
-      "zh": "快速隔热自密封气闸",
-      "desc": "",
-      "ver": 4
-    },
-    "3455710156": {
-      "en": "Visual Fixes N Tweaks",
-      "zh": "视觉修复与调整",
-      "desc": "",
-      "ver": 4
-    },
-    "1844888487": {
-      "en": "Smart Dig // by @Ony 👾",
-      "zh": "智能挖掘 // 作者：@Ony 👾",
-      "desc": "",
-      "ver": 4
-    },
-    "1854895085": {
-      "en": "The Duplicant Reacharound",
-      "zh": "复制人伸展",
-      "desc": "",
-      "ver": 4
-    },
-    "2839006500": {
-      "en": "Free Resource Buildings - Updated",
-      "zh": "免费资源建筑（更新）",
-      "desc": "",
-      "ver": 4
-    },
-    "1751123054": {
-      "en": "Floatation",
-      "zh": "漂浮",
-      "desc": "",
-      "ver": 4
-    },
-    "2875363453": {
-      "en": "More Small Sculptures",
-      "zh": "更多小雕塑",
-      "desc": "",
-      "ver": 4
-    },
-    "2313125589": {
-      "en": "No Mop Limits",
-      "zh": "无拖地限制",
-      "desc": "",
-      "ver": 4
-    },
-    "1715709940": {
-      "en": "Rotate Everything",
-      "zh": "旋转所有内容",
-      "desc": "",
-      "ver": 4
-    },
-    "1732534140": {
-      "en": "Double Sweeper Range",
-      "zh": "双扫雷器范围",
-      "desc": "",
-      "ver": 4
-    },
-    "2854869130": {
-      "en": "Mod Profile Manager [MPM]",
-      "zh": "模组配置管理器 [MPM]",
-      "desc": "",
-      "ver": 4
-    },
-    "3369395347": {
-      "en": "Geyser Control",
-      "zh": "间歇泉控制",
-      "desc": "",
-      "ver": 4
-    },
-    "1822071175": {
-      "en": "BalanceGasPumpConsumption",
-      "zh": "平衡气体泵耗电",
-      "desc": "",
-      "ver": 4
-    },
-    "1825146346": {
-      "en": "EmptyWorlds (SkyBlock)",
-      "zh": "空世界（空岛）",
-      "desc": "",
-      "ver": 4
-    },
-    "1871382174": {
-      "en": "Expanded Lights",
-      "zh": "扩展灯光",
-      "desc": "",
-      "ver": 4
-    },
-    "2129768894": {
-      "en": "PAUSE on ready to print",
-      "zh": "打印就绪时暂停",
-      "desc": "",
-      "ver": 4
-    },
-    "1863598374": {
-      "en": "Deselect New Materials",
-      "zh": "取消选择新材料",
-      "desc": "",
-      "ver": 4
-    },
-    "1801004057": {
-      "en": "Advanced Electrolyzers",
-      "zh": "高级电解器",
-      "desc": "",
-      "ver": 4
-    },
-    "1758223146": {
-      "en": "Stats Unlimited",
-      "zh": "无限属性",
-      "desc": "",
-      "ver": 4
-    },
-    "3059711743": {
-      "en": "Big Storage: Restoraged",
-      "zh": "大容量存储：重构",
-      "desc": "",
-      "ver": 4
-    },
-    "1820866530": {
-      "en": "Piped output",
-      "zh": "管道输出",
-      "desc": "",
-      "ver": 4
-    },
-    "1865119054": {
-      "en": "Schedule Master // by @Ony 👾",
-      "zh": "日程大师",
-      "desc": "",
-      "ver": 4
-    },
-    "1870696175": {
-      "en": "Better Deselect",
-      "zh": "更好的取消选择",
-      "desc": "",
-      "ver": 4
-    },
-    "2630036712": {
-      "en": "Pipette",
-      "zh": "吸管",
-      "desc": "",
-      "ver": 4
-    },
-    "2844843044": {
-      "en": "Drag Area More Visible",
-      "zh": "拖动区域更明显",
-      "desc": "",
-      "ver": 4
-    },
-    "2837919908": {
-      "en": "Rocketry Expanded",
-      "zh": "火箭扩展",
-      "desc": "",
-      "ver": 4
-    },
-    "1830166724": {
-      "en": "Achievement Enabler",
-      "zh": "成就解锁器",
-      "desc": "",
-      "ver": 4
-    },
-    "2059584551": {
-      "en": "Insulated Joint Plate",
-      "zh": "隔热接合板",
-      "desc": "",
-      "ver": 4
-    },
-    "2271373459": {
-      "en": "Map Overlay",
-      "zh": "地图概览",
-      "desc": "",
-      "ver": 4
-    },
-    "3047547550": {
-      "en": "Free Resource Buildings Branch",
-      "zh": "免费资源建筑分支",
-      "desc": "",
-      "ver": 4
-    },
-    "1717519620": {
-      "en": "Oil Well - Any Water",
-      "zh": "油井-任意水",
-      "desc": "",
-      "ver": 4
-    },
-    "1738906344": {
-      "en": "Conveyor Rail Filter",
-      "zh": "运输轨道过滤器",
-      "desc": "",
-      "ver": 4
-    },
-    "3301490799": {
-      "en": "Mass Move Tool",
-      "zh": "批量移动工具",
-      "desc": "",
-      "ver": 4
-    },
-    "3033409170": {
-      "en": "Piped Everything",
-      "zh": "全管道化",
-      "desc": "",
-      "ver": 4
-    },
-    "1820638089": {
-      "en": "Liquid Bottler",
-      "zh": "液体装瓶器",
-      "desc": "",
-      "ver": 4
-    },
-    "2632758219": {
-      "en": "Rational Priority",
-      "zh": "理性优先级",
-      "desc": "",
-      "ver": 4
-    },
-    "1702980293": {
-      "en": "Colorful Shinebugs",
-      "zh": "多彩发光虫",
-      "desc": "",
-      "ver": 4
-    },
-    "1742045344": {
-      "en": "Player Controlled Switch",
-      "zh": "玩家控制开关",
-      "desc": "",
-      "ver": 4
-    },
-    "1285243247": {
-      "en": "Extra Large Map",
-      "zh": "超大世界",
-      "desc": "",
-      "ver": 4
-    },
-    "2949194697": {
-      "en": "Athletic Manual Generator",
-      "zh": "运动手动发电机",
-      "desc": "",
-      "ver": 4
-    },
-    "2556074790": {
-      "en": "[Vanilla + DLC] Better Air Filters updated",
-      "zh": "更好的空气过滤器（更新）",
-      "desc": "",
-      "ver": 4
-    },
-    "3682732647": {
-      "en": "Duplicant Status Bar - All DLC Status HUD",
-      "zh": "复制人状态栏",
-      "desc": "",
-      "ver": 4
-    },
-    "1748601256": {
-      "en": "Longer Bridges",
-      "zh": "更长的桥",
-      "desc": "",
-      "ver": 4
-    },
-    "2629866529": {
-      "en": "Pliers 2021",
-      "zh": "钳子 2021",
-      "desc": "",
-      "ver": 4
-    },
-    "2380984533": {
-      "en": "Multiple Power Generator",
-      "zh": "多联发电机",
-      "desc": "",
-      "ver": 4
-    },
-    "1822175925": {
-      "en": "Faster Jetpacks",
-      "zh": "更快的喷气背包",
-      "desc": "",
-      "ver": 4
-    },
-    "1794510050": {
-      "en": "AllBiomesWorld - Fuleria",
-      "zh": "全生物群系世界-富勒利亚",
-      "desc": "",
-      "ver": 4
-    },
-    "1818138009": {
-      "en": "Customize Buildings (more capacity, less dupes)",
-      "zh": "自定义建筑（更大容量、更少复制人）",
-      "desc": "",
-      "ver": 4
-    },
-    "2950117755": {
-      "en": "Wrangle & Carry",
-      "zh": "捕捉与搬运",
-      "desc": "",
-      "ver": 4
-    },
-    "1732578172": {
-      "en": "Paint Walls",
-      "zh": "粉刷墙壁",
-      "desc": "",
-      "ver": 4
-    },
-    "2539984678": {
-      "en": "Rebuildable AETN",
-      "zh": "可重建反熵热量中和器",
-      "desc": "",
-      "ver": 4
-    },
-    "2688074001": {
-      "en": "Suit Recharger",
-      "zh": "宇航服充电器",
-      "desc": "",
-      "ver": 4
-    },
-    "1873476551": {
-      "en": "Storage Pod",
-      "zh": "储物舱",
-      "desc": "",
-      "ver": 4
-    },
-    "2119648603": {
-      "en": "Font Loader for Traditional Chinese",
-      "zh": "繁体中文字体加载器",
-      "desc": "",
-      "ver": 4
-    },
-    "2263043737": {
-      "en": "Instant Sandbox",
-      "zh": "即时沙盒",
-      "desc": "",
-      "ver": 4
-    },
-    "2968184715": {
-      "en": "Portal Network",
-      "zh": "传送门网络",
-      "desc": "",
-      "ver": 4
-    },
-    "2891895988": {
-      "en": "Closest Material",
-      "zh": "最近材料",
-      "desc": "",
-      "ver": 4
-    },
-    "1971998416": {
-      "en": "automatic harvest",
-      "zh": "自动收获",
-      "desc": "",
-      "ver": 4
-    },
-    "1930918856": {
-      "en": "Solar System Worlds",
-      "zh": "太阳系星球",
-      "desc": "",
-      "ver": 4
-    },
-    "3599672848": {
-      "en": "True Tiles Material Pack",
-      "zh": "真实瓷砖材质包",
-      "desc": "",
-      "ver": 4
-    },
-    "2558292946": {
-      "en": "Hideable Heavy-Watt",
-      "zh": "可隐藏重型电线",
-      "desc": "",
-      "ver": 4
-    },
-    "3657612749": {
-      "en": "Better Dupe Assignment",
-      "zh": "更好的复制人任务分配",
-      "desc": "",
-      "ver": 4
-    },
-    "1979475408": {
-      "en": "Asphalt Tile",
-      "zh": "沥青砖",
-      "desc": "",
-      "ver": 4
-    },
-    "1729816134": {
-      "en": "Refined Metals Usable As Raw Metals",
-      "zh": "精炼金属可作原料金属",
-      "desc": "",
-      "ver": 4
-    },
-    "2582905897": {
-      "en": "Baator",
-      "zh": "巴托",
-      "desc": "",
-      "ver": 4
-    },
-    "2631833478": {
-      "en": "Automatic Geyser Calculation",
-      "zh": "间歇泉自动计算",
-      "desc": "",
-      "ver": 4
-    },
-    "1708809748": {
-      "en": "Critical Notification Pauser",
-      "zh": "关键通知暂停",
-      "desc": "",
-      "ver": 4
-    },
-    "3430960564": {
-      "en": "Transit Tubes Expanded",
-      "zh": "运输管扩展",
-      "desc": "",
-      "ver": 4
-    },
-    "3487819075": {
-      "en": "True Tiles Skin Selector",
-      "zh": "真实瓷砖皮肤选择器",
-      "desc": "",
-      "ver": 4
-    },
-    "2373109589": {
-      "en": "Rest for the Weary",
-      "zh": "为疲惫者提供休息",
-      "desc": "",
-      "ver": 4
-    },
-    "1837883076": {
-      "en": "Buildable Dirt Tile",
-      "zh": "可建造泥土砖",
-      "desc": "",
-      "ver": 4
-    },
-    "2650613352": {
-      "en": "Piped Super Computer (Advanced Research Station -- Water input Continued)",
-      "zh": "管道超级计算机",
-      "desc": "",
-      "ver": 4
-    },
-    "1852314427": {
-      "en": "Compact Info Cards",
-      "zh": "紧凑信息卡",
-      "desc": "",
-      "ver": 4
-    },
-    "2366597538": {
-      "en": "Piped Deodorizer",
-      "zh": "管道除臭器",
-      "desc": "",
-      "ver": 4
-    },
-    "3637202410": {
-      "en": "MAGNET!!!",
-      "zh": "磁铁！！！",
-      "desc": "",
-      "ver": 4
-    },
-    "2548787152": {
-      "en": "Powerless Deodorizers",
-      "zh": "无电除臭器",
-      "desc": "",
-      "ver": 4
-    },
-    "2610275728": {
-      "en": "Threshold Walls",
-      "zh": "门槛墙",
-      "desc": "",
-      "ver": 4
-    },
-    "3135906971": {
-      "en": "Skill Queue",
-      "zh": "技能队列",
-      "desc": "",
-      "ver": 4
-    },
-    "1706142008": {
-      "en": "Mosaic Tile",
-      "zh": "马赛克砖",
-      "desc": "",
-      "ver": 4
-    },
-    "1711115962": {
-      "en": "Infinite Liquid/Gas Sources",
-      "zh": "无限液体/气体源",
-      "desc": "",
-      "ver": 4
-    },
-    "2154537340": {
-      "en": "Don't Idle in Doors",
-      "zh": "不要在门口停留",
-      "desc": "",
-      "ver": 4
-    },
-    "1708810461": {
-      "en": "Fervine",
-      "zh": "炽藤",
-      "desc": "",
-      "ver": 4
-    },
-    "2869608898": {
-      "en": "Bio-Inks: Rechargeable Printing Pod",
-      "zh": "生物墨水",
-      "desc": "",
-      "ver": 4
-    },
-    "3392404591": {
-      "en": "Supply to Closest",
-      "zh": "供应到最近处",
-      "desc": "",
-      "ver": 4
-    },
-    "2837000215": {
-      "en": "Missing Element Textures",
-      "zh": "缺失元素材质",
-      "desc": "",
-      "ver": 4
-    },
-    "2219686881": {
-      "en": "Better Multitool Animations",
-      "zh": "更好的多功能工具动画",
-      "desc": "",
-      "ver": 4
-    },
-    "3196698830": {
-      "en": "Conveyor Tile",
-      "zh": "传送带砖",
-      "desc": "",
-      "ver": 4
-    },
-    "2679005270": {
-      "en": "Worn Suit doesn't drop Canister & Suit Docks Tune-Up",
-      "zh": "破损宇航服不掉氧气罐 / 挂架调整",
-      "desc": "",
-      "ver": 4
-    },
-    "2126548651": {
-      "en": "Stirling Engine",
-      "zh": "斯特林发动机",
-      "desc": "",
-      "ver": 4
-    },
-    "2135682628": {
-      "en": "Build Straight Up",
-      "zh": "垂直建造",
-      "desc": "",
-      "ver": 4
-    },
-    "1843550325": {
-      "en": "Hatch Morphs",
-      "zh": "哈奇变种",
-      "desc": "",
-      "ver": 4
-    },
-    "2356326908": {
-      "en": "Wireless Power",
-      "zh": "无线电力",
-      "desc": "",
-      "ver": 4
-    },
-    "2524767809": {
-      "en": "Bottle Emptier Variable Size",
-      "zh": "可调容量倒瓶器",
-      "desc": "",
-      "ver": 4
-    },
-    "1850356486": {
-      "en": "Insulated Farm Tiles",
-      "zh": "隔热农用砖",
-      "desc": "",
-      "ver": 4
-    },
-    "1873666181": {
-      "en": "ImbaStorages",
-      "zh": "超模储物",
-      "desc": "",
-      "ver": 4
-    },
-    "1847165596": {
-      "en": "I Love Slicksters - Morphs !",
-      "zh": "我爱滑头威-变种",
-      "desc": "",
-      "ver": 4
-    },
-    "2407398520": {
-      "en": "Custom Reservoirs",
-      "zh": "自定义储液库",
-      "desc": "",
-      "ver": 4
-    },
-    "1706061612": {
-      "en": "Marble Tile",
-      "zh": "大理石砖",
-      "desc": "",
-      "ver": 4
-    },
-    "2965547030": {
-      "en": "Skills Master // by @Ony 👾",
-      "zh": "技能大师",
-      "desc": "",
-      "ver": 4
-    },
-    "2041219184": {
-      "en": "Debug Console // by @Ony 👾",
-      "zh": "调试控制台",
-      "desc": "",
-      "ver": 4
-    },
-    "2163720966": {
-      "en": "Adjustable Coolers",
-      "zh": "可调冷却器",
-      "desc": "",
-      "ver": 4
-    },
-    "2795878144": {
-      "en": "Space Radiator",
-      "zh": "太空散热器",
-      "desc": "",
-      "ver": 4
-    },
-    "2556517152": {
-      "en": "Plastic Door",
-      "zh": "塑料门",
-      "desc": "",
-      "ver": 4
-    },
-    "3434920353": {
-      "en": "Insulated Joint Plate [FIXED]",
-      "zh": "隔热接合板[修复]",
-      "desc": "",
-      "ver": 4
-    },
-    "1823182964": {
-      "en": "Palmera Tree",
-      "zh": "棕榈树",
-      "desc": "",
-      "ver": 4
-    },
-    "1972768699": {
-      "en": "Priority Zero",
-      "zh": "零优先级",
-      "desc": "",
-      "ver": 4
-    },
-    "1882896929": {
-      "en": "Giant Doors",
-      "zh": "巨型门",
-      "desc": "",
-      "ver": 4
-    },
-    "1878592057": {
-      "en": "CustomTemperatureOverlay",
-      "zh": "自定义温度概览",
-      "desc": "",
-      "ver": 4
-    },
-    "1718226085": {
-      "en": "Wireless Automation",
-      "zh": "无线自动化",
-      "desc": "",
-      "ver": 4
-    },
-    "3204363352": {
-      "en": "More Emotions",
-      "zh": "更多表情",
-      "desc": "",
-      "ver": 4
-    },
-    "2642931981": {
-      "en": "Refresh Printing Pod",
-      "zh": "刷新打印舱",
-      "desc": "",
-      "ver": 4
-    },
-    "1970894610": {
-      "en": "Mineral Processing - Metallurgy",
-      "zh": "矿物处理-冶金",
-      "desc": "",
-      "ver": 4
-    },
-    "2888290233": {
-      "en": "Dupes Machinery",
-      "zh": "复制人机械",
-      "desc": "",
-      "ver": 4
-    },
-    "1888643088": {
-      "en": "telescope auto research",
-      "zh": "望远镜自动研究",
-      "desc": "",
-      "ver": 4
-    },
-    "2021324045": {
-      "en": "Dupes Refrigeration",
-      "zh": "复制人制冷",
-      "desc": "",
-      "ver": 4
-    },
-    "3848465161": {
-      "en": "Automatic Geyser Calculation",
-      "zh": "自动间歇泉计算",
-      "desc": "",
-      "ver": 7
-    },
-    "3847957399": {
-      "en": "Panel Scale",
-      "zh": "面板缩放",
-      "desc": "",
-      "ver": 8
-    },
-    "1830443217": {
-      "en": "Travel tube crossing wall and ladder",
-      "zh": "穿墙与梯子的运输管道",
-      "desc": "",
-      "ver": 9
-    },
-    "2206905516": {
-      "en": "Smart Egg Incubator(DLC Compatible)",
-      "zh": "智能孵蛋器（兼容DLC）",
-      "desc": "",
-      "ver": 9
-    },
-    "3542667178": {
-      "en": "Better Repair",
-      "zh": "更好的维修",
-      "desc": "",
-      "ver": 9
-    },
-    "3028181310": {
-      "en": "Advanced Flow Management",
-      "zh": "高级流量管理",
-      "desc": "",
-      "ver": 9
-    },
-    "2536616489": {
-      "en": "[DLC+Vanilla]Travel Tube Anywhere",
-      "zh": "随处可建运输管道（本体+DLC）",
-      "desc": "",
-      "ver": 9
-    },
-    "1934934314": {
-      "en": "Advanced Generators",
-      "zh": "高级发电机",
-      "desc": "",
-      "ver": 9
-    },
-    "3303494244": {
-      "en": "Chain Tool",
-      "zh": "连锁工具",
-      "desc": "",
-      "ver": 9
-    },
-    "3096204182": {
-      "en": "Giga-watt Wire",
-      "zh": "千兆瓦电线",
-      "desc": "",
-      "ver": 9
-    },
-    "2765256496": {
-      "en": "AI Controlled Rockets (DLC)",
-      "zh": "AI 控制火箭（DLC）",
-      "desc": "",
-      "ver": 9
-    },
-    "2806200110": {
-      "en": "High Pressure Applications",
-      "zh": "高压应用",
-      "desc": "",
-      "ver": 9
-    },
-    "2554708805": {
-      "en": "Choose Neural Vacillator",
-      "zh": "选择神经振荡器",
-      "desc": "",
-      "ver": 9
-    },
-    "3513358591": {
-      "en": "Omnificia Asteroid",
-      "zh": "全能小行星",
-      "desc": "",
-      "ver": 9
-    },
-    "3231749807": {
-      "en": "Fast Door",
-      "zh": "快速门",
-      "desc": "",
-      "ver": 9
-    },
-    "2883096049": {
-      "en": "[Vanilla + DLC] Signs, Tags and Ribbons",
-      "zh": "标志、标签与丝带（本体+DLC）",
-      "desc": "",
-      "ver": 9
-    },
-    "2093302246": {
-      "en": "Airtight/Airlock Door With Half Door",
-      "zh": "带半门的密闭/气闸门",
-      "desc": "",
-      "ver": 9
-    },
-    "1729316811": {
-      "en": "Happy digging: Dwarf Edition",
-      "zh": "快乐挖掘：矮人版",
-      "desc": "",
-      "ver": 9
-    },
-    "2787598894": {
-      "en": "The Golden Throne (Buffed gold lavatories)",
-      "zh": "黄金王座（强化金马桶）",
-      "desc": "",
-      "ver": 9
-    },
-    "1861473661": {
-      "en": "Autosave Drag Fix",
-      "zh": "自动保存卡顿修复",
-      "desc": "",
-      "ver": 9
-    },
-    "2880433226": {
-      "en": "Grouped Resources",
-      "zh": "资源分组",
-      "desc": "",
-      "ver": 9
-    },
-    "3636360749": {
-      "en": "Auto Connect: Power",
-      "zh": "自动连接：电力",
-      "desc": "",
-      "ver": 9
-    },
-    "3746576803": {
-      "en": "Too Many Dupes",
-      "zh": "复制人太多了",
-      "desc": "",
-      "ver": 9
-    },
-    "2603191165": {
-      "en": "Deconstructable Mini-Pod",
-      "zh": "可拆除的迷你打印舱",
-      "desc": "",
-      "ver": 9
-    },
-    "1706080287": {
-      "en": "Show Industrial Machinery Tag",
-      "zh": "显示工业机械标签",
-      "desc": "",
-      "ver": 9
-    },
-    "2119934242": {
-      "en": "Advanced Space Cooler",
-      "zh": "高级太空冷却器",
-      "desc": "",
-      "ver": 9
-    },
-    "2018048391": {
-      "en": "SuperSmartBattery[Vanilla+DLC]",
-      "zh": "超级智能电池（本体+DLC）",
-      "desc": "",
-      "ver": 9
-    },
-    "2962220957": {
-      "en": "Modify Difficulty Settings",
-      "zh": "修改难度设置",
-      "desc": "",
-      "ver": 9
-    },
-    "3390581599": {
-      "en": "Decor Pack S - Winters Delight",
-      "zh": "装饰包S：冬日喜悦",
-      "desc": "",
-      "ver": 9
-    },
-    "2555723006": {
-      "en": "Rotate Buildings",
-      "zh": "旋转建筑",
-      "desc": "",
-      "ver": 9
-    },
-    "2818855295": {
-      "en": "Canned Food",
-      "zh": "罐头食品",
-      "desc": "",
-      "ver": 9
-    },
-    "3430682737": {
-      "en": "Voidria",
-      "zh": "虚空星",
-      "desc": "",
-      "ver": 9
-    },
-    "1730126196": {
-      "en": "Pipe Pressure Valve",
-      "zh": "管道压力阀",
-      "desc": "",
-      "ver": 9
-    },
-    "1989737447": {
-      "en": "Default Building Settings",
-      "zh": "默认建筑设置",
-      "desc": "",
-      "ver": 9
-    },
-    "1870540864": {
-      "en": "DraggableUI",
-      "zh": "可拖动界面",
-      "desc": "",
-      "ver": 9
-    },
-    "1706161210": {
-      "en": "Suit Docks Store 75kg Oxygen",
-      "zh": "服装存放处储存75kg氧气",
-      "desc": "",
-      "ver": 9
-    },
-    "1959130035": {
-      "en": "No Pointless Scrollbars",
-      "zh": "去除无意义滚动条",
-      "desc": "",
-      "ver": 9
-    },
-    "2169776807": {
-      "en": "Clarified Max Decor",
-      "zh": "显示最大装饰度",
-      "desc": "",
-      "ver": 9
-    },
-    "3462174357": {
-      "en": "Real Time Clock",
-      "zh": "实时时钟",
-      "desc": "",
-      "ver": 9
-    },
-    "3384457117": {
-      "en": "Instant Switch Toggle",
-      "zh": "瞬间开关切换",
-      "desc": "",
-      "ver": 9
-    },
-    "3749231019": {
-      "en": "Natural Construction - Tiles & Backwalls",
-      "zh": "自然建造：瓷砖与背景墙",
-      "desc": "",
-      "ver": 9
-    },
-    "3664750796": {
-      "en": "Grip Now Included",
-      "zh": "现已包含抓手",
-      "desc": "",
-      "ver": 9
-    },
-    "1818145851": {
-      "en": "Customize Plants",
-      "zh": "自定义植物",
-      "desc": "",
-      "ver": 9
-    },
-    "2462402015": {
-      "en": "Passive Gas Vent Input",
-      "zh": "被动式排气口输入",
-      "desc": "",
-      "ver": 9
-    },
-    "2032187035": {
-      "en": "Popup Control",
-      "zh": "弹窗控制",
-      "desc": "",
-      "ver": 9
-    },
-    "3586927171": {
-      "en": "Water Gate",
-      "zh": "水闸门",
-      "desc": "",
-      "ver": 9
-    },
-    "2593265755": {
-      "en": "Fan Tiles",
-      "zh": "风扇瓷砖",
-      "desc": "",
-      "ver": 9
-    },
-    "1909037839": {
-      "en": "Clean HUD",
-      "zh": "简洁HUD",
-      "desc": "",
-      "ver": 9
-    },
-    "2684601534": {
-      "en": "Dismantle the rocket",
-      "zh": "拆除火箭",
-      "desc": "",
-      "ver": 9
-    },
-    "3113986230": {
-      "en": "Wall Pumps - Fixed",
-      "zh": "墙壁泵（修复版）",
-      "desc": "",
-      "ver": 9
-    },
-    "2661907148": {
-      "en": "Chemical Processing: Industrial Overhaul Edition",
-      "zh": "化学加工：工业大修版",
-      "desc": "",
-      "ver": 9
-    },
-    "3405454008": {
-      "en": "Stats Unlimited Fixed",
-      "zh": "属性无限（修复版）",
-      "desc": "",
-      "ver": 9
-    },
-    "1981435171": {
-      "en": "Fan Tiles",
-      "zh": "风扇瓷砖",
-      "desc": "",
-      "ver": 10
-    },
-    "1967921388": {
-      "en": "Stock Bug Fix",
-      "zh": "原版Bug修复",
-      "desc": "",
-      "ver": 10
-    },
-    "2037089892": {
-      "en": "Trashcans",
-      "zh": "垃圾桶",
-      "desc": "",
-      "ver": 10
-    },
-    "2451195132": {
-      "en": "Insulated Radbolt Joint Plate",
-      "zh": "隔热辐射粒子接合板",
-      "desc": "",
-      "ver": 10
-    },
-    "3505882053": {
-      "en": "Better Wires",
-      "zh": "更好的电线",
-      "desc": "",
-      "ver": 10
-    },
-    "3145815349": {
-      "en": "Advanced Coolers",
-      "zh": "高级冷却器",
-      "desc": "",
-      "ver": 10
-    },
-    "2073611052": {
-      "en": "MiniBase",
-      "zh": "迷你基地",
-      "desc": "",
-      "ver": 10
-    },
-    "1885140949": {
-      "en": "Carbon Revolution",
-      "zh": "碳革命",
-      "desc": "",
-      "ver": 10
-    },
-    "1911094447": {
-      "en": "Any Starting Dupe",
-      "zh": "任意初始复制人",
-      "desc": "",
-      "ver": 10
-    },
-    "1717499632": {
-      "en": "Less Waste From Jetpacks",
-      "zh": "喷气背包更少浪费",
-      "desc": "",
-      "ver": 10
-    },
-    "1868495239": {
-      "en": "Huge Battery",
-      "zh": "巨型电池",
-      "desc": "",
-      "ver": 10
-    },
-    "1914501780": {
-      "en": "Food Supply Tooltips",
-      "zh": "食物供应提示",
-      "desc": "",
-      "ver": 10
-    },
-    "1899088142": {
-      "en": "Carousel [for older game versions]",
-      "zh": "旋转木马[旧版本]",
-      "desc": "",
-      "ver": 10
-    },
-    "2359640901": {
-      "en": "Rename Asteroids",
-      "zh": "重命名小行星",
-      "desc": "",
-      "ver": 10
-    },
-    "2053191586": {
-      "en": "New Infinite Sources[Stop updating]",
-      "zh": "新无限资源[停止更新]",
-      "desc": "",
-      "ver": 10
-    },
-    "2193798307": {
-      "en": "AutoHarvest",
-      "zh": "自动收获",
-      "desc": "",
-      "ver": 10
-    },
-    "2808978019": {
-      "en": "Hold Construction",
-      "zh": "暂停建造",
-      "desc": "",
-      "ver": 10
-    },
-    "2797484988": {
-      "en": "Portal Cube",
-      "zh": "传送门方块",
-      "desc": "",
-      "ver": 10
-    },
-    "2383900750": {
-      "en": "[Vanilla + DLC] Conveyor Rail Display",
-      "zh": "[原版+DLC]传送带显示",
-      "desc": "",
-      "ver": 10
-    },
-    "1913589787": {
-      "en": "Big Storage",
-      "zh": "大容量存储",
-      "desc": "",
-      "ver": 10
-    },
-    "3114318122": {
-      "en": "Travel Tube Crossing Ladder",
-      "zh": "跨梯运输管",
-      "desc": "",
-      "ver": 10
-    },
-    "1733560461": {
-      "en": "Meteor Defense Laser",
-      "zh": "流星防御激光",
-      "desc": "",
-      "ver": 10
-    },
-    "2277619848": {
-      "en": "No Sensor Limits",
-      "zh": "传感器无限制",
-      "desc": "",
-      "ver": 10
-    },
-    "1875446986": {
-      "en": "Bleachstone Refinery",
-      "zh": "漂白石精炼厂",
-      "desc": "",
-      "ver": 10
-    },
-    "1766302971": {
-      "en": "No Leaky Walls",
-      "zh": "不漏水的墙",
-      "desc": "",
-      "ver": 10
-    },
-    "1840237194": {
-      "en": "AlternateFastSpeed - 1x 5x 10x",
-      "zh": "备选快速速度-1x 5x 10x",
-      "desc": "",
-      "ver": 10
-    },
-    "2093080114": {
-      "en": "Unrestricted Transit Tubes",
-      "zh": "无限制运输管",
-      "desc": "",
-      "ver": 10
-    },
-    "3303976854": {
-      "en": "True Spices (texture mod)",
-      "zh": "真实香料（材质模组）",
-      "desc": "",
-      "ver": 10
-    },
-    "2713769536": {
-      "en": "Temperature Controller",
-      "zh": "温度控制器",
-      "desc": "",
-      "ver": 10
-    },
-    "2433887112": {
-      "en": "Workshop Profiles",
-      "zh": "工坊配置",
-      "desc": "",
-      "ver": 10
-    },
-    "1891350955": {
-      "en": "Puft Morphs",
-      "zh": "帕夫变种",
-      "desc": "",
-      "ver": 10
-    },
-    "1911357229": {
-      "en": "Diseases Restored",
-      "zh": "疾病恢复",
-      "desc": "",
-      "ver": 10
-    },
-    "1722760223": {
-      "en": "Reset Build Priority",
-      "zh": "重置建造优先级",
-      "desc": "",
-      "ver": 10
-    },
-    "3333197339": {
-      "en": "Priority Master // by @Ony 👾",
-      "zh": "优先级大师 // by @Ony 👾",
-      "desc": "",
-      "ver": 10
-    },
-    "2794010196": {
-      "en": "Dumping Sign",
-      "zh": "倾倒标志",
-      "desc": "",
-      "ver": 10
-    },
-    "1735543242": {
-      "en": "Stop Sublimation While In Storage",
-      "zh": "储存时停止升华",
-      "desc": "",
-      "ver": 10
-    },
-    "3582340906": {
-      "en": "Buildable Natural Tile – Fix",
-      "zh": "可建造自然砖块-修复",
-      "desc": "",
-      "ver": 10
-    },
-    "2897886291": {
-      "en": "Sweep Zones",
-      "zh": "清扫区域",
-      "desc": "",
-      "ver": 10
-    },
-    "2432751162": {
-      "en": "Wild Planter Box",
-      "zh": "野生种植箱",
-      "desc": "",
-      "ver": 10
-    },
-    "1879993030": {
-      "en": "Repeat Last Build // by @Ony 👾",
-      "zh": "重复上次建造 // by @Ony 👾",
-      "desc": "",
-      "ver": 10
-    },
-    "2381541381": {
-      "en": "Egg Cryopreservation",
-      "zh": "蛋冷冻保存",
-      "desc": "",
-      "ver": 10
-    },
-    "1991239137": {
-      "en": "Micro Transformer",
-      "zh": "微型变压器",
-      "desc": "",
-      "ver": 10
-    },
-    "1872801058": {
-      "en": "Raincheck (Printing Pod Time Refund)",
-      "zh": "延期（打印舱时间返还）",
-      "desc": "",
-      "ver": 10
-    },
-    "1946209956": {
-      "en": "Fashionistic",
-      "zh": "时尚达人",
-      "desc": "",
-      "ver": 10
-    },
-    "3755915137": {
-      "en": "Fast Insulated Self Sealing AirLock Continued",
-      "zh": "快速隔热自封气闸-续",
-      "desc": "",
-      "ver": 10
-    },
-    "1737690640": {
-      "en": "High Flow Storage",
-      "zh": "高流量存储",
-      "desc": "",
-      "ver": 10
-    },
-    "2836891707": {
-      "en": "AutomaticMetalRefinery",
-      "zh": "自动金属精炼厂",
-      "desc": "",
-      "ver": 10
-    },
-    "2562813586": {
-      "en": "Custom Generators",
-      "zh": "自定义发电机",
-      "desc": "",
-      "ver": 10
-    },
-    "1737903327": {
-      "en": "DisplayAllTemps",
-      "zh": "显示所有温度",
-      "desc": "",
-      "ver": 10
-    },
-    "2732972618": {
-      "en": "Clean Deconstruction",
-      "zh": "清洁拆除",
-      "desc": "",
-      "ver": 10
-    },
-    "3284635963": {
-      "en": "Mods Presets Organizer (MPOrganizer) // by @Ony 👾",
-      "zh": "模组预设管理器 // by @Ony 👾",
-      "desc": "",
-      "ver": 10
-    },
-    "2883629440": {
-      "en": "Dupes Engineering",
-      "zh": "复制人工程",
-      "desc": "",
-      "ver": 10
-    },
-    "2151864710": {
-      "en": "Pip Morphs",
-      "zh": "树鼠变种",
-      "desc": "",
-      "ver": 10
-    },
-    "3305595229": {
-      "en": "Build Over Plants",
-      "zh": "在植物上建造",
-      "desc": "",
-      "ver": 10
-    },
-    "1797345263": {
-      "en": "Neon Eden",
-      "zh": "霓虹伊甸",
-      "desc": "",
-      "ver": 11
-    },
-    "2761462871": {
-      "en": "Rover's Recharger",
-      "zh": "漫游者充电器",
-      "desc": "",
-      "ver": 11
-    },
-    "2013164217": {
-      "en": "System Clock",
-      "zh": "系统时钟",
-      "desc": "",
-      "ver": 11
-    },
-    "1703400426": {
-      "en": "Debug Does Not Discover Map",
-      "zh": "调试不揭示地图",
-      "desc": "",
-      "ver": 11
-    },
-    "3734826909": {
-      "en": "Search Overlay (Material Search Overlay)",
-      "zh": "搜索覆盖层（材料搜索）",
-      "desc": "",
-      "ver": 11
-    },
-    "2557346794": {
-      "en": "Sharing Is Caring",
-      "zh": "分享即关怀",
-      "desc": "",
-      "ver": 11
-    },
-    "2836853288": {
-      "en": "AutomaticDesalinator",
-      "zh": "自动脱盐器",
-      "desc": "",
-      "ver": 11
-    },
-    "2834936494": {
-      "en": "Forbid Items",
-      "zh": "禁用物品",
-      "desc": "",
-      "ver": 11
-    },
-    "1938117526": {
-      "en": "Mechanics Station",
-      "zh": "机械站",
-      "desc": "",
-      "ver": 11
-    },
-    "2263396355": {
-      "en": "Drecko Morphs",
-      "zh": "毛鳞壁虎变种",
-      "desc": "",
-      "ver": 11
-    },
-    "1992978572": {
-      "en": "Deconstruct Only Buildings",
-      "zh": "仅拆除建筑",
-      "desc": "",
-      "ver": 11
-    },
-    "3837112063": {
-      "en": "Moono",
-      "zh": "月诺",
-      "desc": "",
-      "ver": 11
-    },
-    "3164212090": {
-      "en": "Build Menu Search Quick Select Hotkeys",
-      "zh": "建造菜单搜索与快速选择热键",
-      "desc": "",
-      "ver": 11
-    },
-    "2627472154": {
-      "en": "IceBox",
-      "zh": "冰箱",
-      "desc": "",
-      "ver": 11
-    },
-    "3743010929": {
-      "en": "Omnificia II",
-      "zh": "万物工坊 II",
-      "desc": "",
-      "ver": 11
-    },
-    "3286559448": {
-      "en": "Bubbles Bathtub",
-      "zh": "泡泡浴缸",
-      "desc": "",
-      "ver": 11
-    },
-    "2893508694": {
-      "en": "Food Poisoning Dies In Pure Water",
-      "zh": "食物中毒在纯水中消亡",
-      "desc": "",
-      "ver": 11
-    },
-    "1834180425": {
-      "en": "Hyper Reservoirs (Vanilla/DLC)",
-      "zh": "超级水库（原版/DLC）",
-      "desc": "",
-      "ver": 11
-    },
-    "3382061617": {
-      "en": "MiniBase Forever Edition",
-      "zh": "迷你基地永久版",
-      "desc": "",
-      "ver": 11
-    },
-    "3024728464": {
-      "en": "Extended Building Width",
-      "zh": "扩展建筑宽度",
-      "desc": "",
-      "ver": 11
-    },
-    "2982985962": {
-      "en": "Auto Suit Delivery",
-      "zh": "自动送服",
-      "desc": "",
-      "ver": 11
-    },
-    "2350553957": {
-      "en": "Smelter",
-      "zh": "熔炉",
-      "desc": "",
-      "ver": 11
-    },
-    "1938747693": {
-      "en": "Thermal Interface Plate",
-      "zh": "热界面板",
-      "desc": "",
-      "ver": 11
-    },
-    "1716259377": {
-      "en": "Power Tweaks",
-      "zh": "电力调整",
-      "desc": "",
-      "ver": 11
-    },
-    "2840104621": {
-      "en": "Scan & Relay Satellites (DLC)",
-      "zh": "扫描中继卫星（DLC）",
-      "desc": "",
-      "ver": 11
-    },
-    "3536603467": {
-      "en": "Random Clothes",
-      "zh": "随机服装",
-      "desc": "",
-      "ver": 11
-    },
-    "2852279246": {
-      "en": "Rebuild Tiles",
-      "zh": "重建砖块",
-      "desc": "",
-      "ver": 11
-    },
-    "2778941969": {
-      "en": "Better Farming Effects and Tweaks",
-      "zh": "更好的农业效果与调整",
-      "desc": "",
-      "ver": 11
-    },
-    "1885249412": {
-      "en": "Adjustable Transformers",
-      "zh": "可调变压器",
-      "desc": "",
-      "ver": 11
-    },
-    "2191194318": {
-      "en": "WheezeWort without Phosphorite",
-      "zh": "无磷矿的芳香百合",
-      "desc": "",
-      "ver": 11
-    },
-    "2607620648": {
-      "en": "Mismatched Wire Finder",
-      "zh": "错配电线查找器",
-      "desc": "",
-      "ver": 11
-    },
-    "1887236601": {
-      "en": "Favorite Buildings ⭐ Custom Key Bindings // by @Ony 👾",
-      "zh": "收藏建筑 ⭐ 自定义快捷键 // by @Ony 👾",
-      "desc": "",
-      "ver": 11
-    },
-    "2820896505": {
-      "en": "Extended Bridges Fix - Bring Order To Your Factory",
-      "zh": "扩展桥修复 - 让工厂井然有序",
-      "desc": "",
-      "ver": 11
-    },
-    "3160195957": {
-      "en": "Paint your Pipes & Wires",
-      "zh": "给管道和电线刷色",
-      "desc": "",
-      "ver": 11
-    },
-    "3385429972": {
-      "en": "More Bionics",
-      "zh": "更多仿生人",
-      "desc": "",
-      "ver": 11
-    },
-    "2919833683": {
-      "en": "Single Asteroid Clusters",
-      "zh": "单小行星群",
-      "desc": "",
-      "ver": 11
-    },
-    "2119775064": {
-      "en": "Advanced Liquid Cooler",
-      "zh": "高级液体冷却器",
-      "desc": "",
-      "ver": 11
-    },
-    "2982311017": {
-      "en": "Reverse Bridges",
-      "zh": "反向桥",
-      "desc": "",
-      "ver": 11
-    },
-    "3797420331": {
-      "en": "On-Demand Production",
-      "zh": "按需生产",
-      "desc": "",
-      "ver": 11
-    },
-    "2014558219": {
-      "en": "Automation Expanded",
-      "zh": "自动化扩展",
-      "desc": "",
-      "ver": 11
-    },
-    "2020793956": {
-      "en": "Pacu Morphs",
-      "zh": "帕库鱼变种",
-      "desc": "",
-      "ver": 11
-    },
-    "3358334623": {
-      "en": "Mineral Processing - Mining",
-      "zh": "矿物加工 - 采矿",
-      "desc": "",
-      "ver": 11
-    },
-    "1810801031": {
-      "en": "Ethanol Geyser",
-      "zh": "乙醇间歇泉",
-      "desc": "",
-      "ver": 11
-    },
-    "3486175417": {
-      "en": "1000TLargeStorageLocker",
-      "zh": "1000 吨大容量储物柜",
-      "desc": "",
-      "ver": 11
-    },
-    "2042663291": {
-      "en": "Configurable Sweepy",
-      "zh": "可配置清扫机",
-      "desc": "",
-      "ver": 11
-    },
-    "3560856988": {
-      "en": "POIs Now Included",
-      "zh": "现在包含遗迹点",
-      "desc": "",
-      "ver": 11
-    },
-    "3609497409": {
-      "en": "Rendezvous Table",
-      "zh": "交谊桌",
-      "desc": "",
-      "ver": 11
-    },
-    "2844433909": {
-      "en": "Safe Autosave",
-      "zh": "安全自动保存",
-      "desc": "",
-      "ver": 11
-    },
-    "2616068109": {
-      "en": "No Suit Wear",
-      "zh": "宇航服不磨损",
-      "desc": "",
-      "ver": 11
-    },
-    "3612606893": {
-      "en": "Filterable Auto-Compost",
-      "zh": "可筛选自动堆肥",
-      "desc": "",
-      "ver": 11
-    },
-    "1852077143": {
-      "en": "Lightning fast Menus",
-      "zh": "极速菜单",
-      "desc": "",
-      "ver": 11
-    },
-    "1820831167": {
-      "en": "Laser Turret (Vanilla/DLC)",
-      "zh": "激光炮塔（原版/DLC）",
-      "desc": "",
-      "ver": 11
-    },
-    "3544371748": {
-      "en": "Splitters MK II",
-      "zh": "分流器 MK II",
-      "desc": "",
-      "ver": 11
-    },
-    "2825634502": {
-      "en": "Gambling Machine",
-      "zh": "赌博机",
-      "desc": "",
-      "ver": 11
-    }
+ "schema": 1,
+ "version": 12,
+ "updated": 1796116491,
+ "entries": {
+  "1717463209": {
+   "en": "Bigger Camera Zoom Out",
+   "zh": "更大的镜头缩放",
+   "desc": "允许把镜头拉得更远，并可滚动到地图边缘，无需调试或截图模式。",
+   "ver": 1
+  },
+  "1725950119": {
+   "en": "No Long Commutes",
+   "zh": "免长途通勤",
+   "desc": "完全禁用“长途通勤”通知。",
+   "ver": 1
+  },
+  "1838445101": {
+   "en": "DGSM  - Duplicants Generation Settings Manager // by @Ony 👾",
+   "zh": "复制人生成设置管理器",
+   "desc": "自定义初始复制人的特质、属性和压力反应，免去反复重开。",
+   "ver": 1
+  },
+  "1855163252": {
+   "en": "Falling Sand",
+   "zh": "落沙挖掘",
+   "desc": "自动对会掉落的沙子、雪、风化岩等不稳定方块下达挖掘指令。",
+   "ver": 1
+  },
+  "1863428350": {
+   "en": "Sweep By Type",
+   "zh": "按类型清扫",
+   "desc": "给“清扫”工具增加按物品类型筛选的功能。",
+   "ver": 1
+  },
+  "1867707267": {
+   "en": "Fast Save",
+   "zh": "快速保存",
+   "desc": "精简存档数据，加快保存、读取和自动保存，后期最多提速约 50%。",
+   "ver": 1
+  },
+  "1878896484": {
+   "en": "Better Automation Overlay",
+   "zh": "更好的自动化概览",
+   "desc": "增强自动化概览：设置标签、固定端口，不改变自动化逻辑。",
+   "ver": 1
+  },
+  "1960947963": {
+   "en": "Better Info Cards",
+   "zh": "更好的信息卡",
+   "desc": "重做信息卡，支持分组、更多卡片和更清晰的物品信息。",
+   "ver": 1
+  },
+  "1960996649": {
+   "en": "Show Building Ranges",
+   "zh": "显示建筑范围",
+   "desc": "选中或放置建筑时显示其作用范围。",
+   "ver": 1
+  },
+  "2018291283": {
+   "en": "Mod Updater",
+   "zh": "模组更新器",
+   "desc": "自动把创意工坊模组更新到最新版本，解决缓存导致的旧版本问题。",
+   "ver": 1
+  },
+  "2047308624": {
+   "en": "No Manual Delivery",
+   "zh": "禁用人工搬运",
+   "desc": "禁止复制人手动搬运材料，交给运输系统自动供应。",
+   "ver": 1
+  },
+  "2077848080": {
+   "en": "Rocket Calculator",
+   "zh": "火箭计算器",
+   "desc": "按当前太空目的地计算氧化剂/燃料用量，并显示火箭最远航程。",
+   "ver": 1
+  },
+  "2435244304": {
+   "en": "Blueprints fixed",
+   "zh": "蓝图修复",
+   "desc": "修复并恢复蓝图功能，可复制粘贴建筑与挖掘/建造指令。",
+   "ver": 1
+  },
+  "2493100777": {
+   "en": "Pip Plant Overlay",
+   "zh": "树鼠种植概览",
+   "desc": "显示树鼠可以种植种子的位置，并解释不能种的原因。",
+   "ver": 1
+  },
+  "2667816955": {
+   "en": "Move This Here",
+   "zh": "移到这里",
+   "desc": "增加“移到这里”工具，可按指定数量搬运资源、液体和气体。",
+   "ver": 1
+  },
+  "2721654252": {
+   "en": "Demolish Neutronium",
+   "zh": "拆除中子质",
+   "desc": "允许用挖掘指令拆除中子质方块。",
+   "ver": 1
+  },
+  "2856555858": {
+   "en": "Duplicant Stat Selector [DSS]",
+   "zh": "复制人属性选择器",
+   "desc": "在开局时自定义复制人的数量、特质和兴趣。",
+   "ver": 1
+  },
+  "2859877461": {
+   "en": "Moveable Printing Pods",
+   "zh": "可移动打印舱",
+   "desc": "允许拆除并重建打印舱和迷你打印舱。",
+   "ver": 1
+  },
+  "3007505281": {
+   "en": "MovableFeatures 位移信标",
+   "zh": "位移信标",
+   "desc": "为部分不可移动设施增加“移动到”按钮。",
+   "ver": 1
+  },
+  "3120193648": {
+   "en": "Debug Buttons",
+   "zh": "调试按钮",
+   "desc": "增加快捷按钮，一键开启调试模式。",
+   "ver": 1
+  },
+  "3374671941": {
+   "en": "U&F-Translate Fix 翻译修正",
+   "zh": "翻译修正",
+   "desc": "修复并改进游戏内翻译显示。",
+   "ver": 1
+  },
+  "3477214095": {
+   "en": "Auto Drop Gas Bottler Filler and Liquid Filler",
+   "zh": "自动掉落装瓶器与液体灌装机",
+   "desc": "自动把装瓶器和液体灌装机装满后掉落，可开关。",
+   "ver": 1
+  },
+  "3843914778": {
+   "en": "Better Info Cards [AI FIX]",
+   "zh": "更好的信息卡 [AI 修复]",
+   "desc": "更好的信息卡的修复/兼容版本。",
+   "ver": 1
+  },
+  "3845777362": {
+   "en": "模组汉化补译包（Mod Translation Pack）",
+   "zh": "模组汉化补译包",
+   "desc": "为部分创意工坊模组补充或校订简体中文标题与描述。",
+   "ver": 1
+  },
+  "1893887916": {
+   "en": "Research Queue",
+   "zh": "研究队列",
+   "desc": "可把多项科技按顺序加入研究队列，支持跨分类；按住 Shift 点击科技会自动加入其前置科技。",
+   "ver": 1
+  },
+  "1868454866": {
+   "en": "No Drop // by @Ony 👾",
+   "zh": "不再掉落",
+   "desc": "复制人爬梯时喘气不再丢下携带的资源，会走到合适位置再放下。",
+   "ver": 1
+  },
+  "1881925531": {
+   "en": "Queue for Sinks",
+   "zh": "洗手台排队",
+   "desc": "洗手池、洗手台、消毒站等厕卫建筑繁忙时，复制人会自动排队等候。",
+   "ver": 1
+  },
+  "1879935708": {
+   "en": "select last care package",
+   "zh": "上次补给包刷新",
+   "desc": "刷新选人界面默认出现上次打印的补给包，同时保留刷新选人功能。",
+   "ver": 1
+  },
+  "2002421412": {
+   "en": "Customizable Speed",
+   "zh": "自定义速度",
+   "desc": "在模组菜单里直接调整游戏速度，无需切换模组或重启游戏（需重载存档）。",
+   "ver": 1
+  },
+  "2094698134": {
+   "en": "Airlock Door",
+   "zh": "气闸门",
+   "desc": "新增完全隔绝气体与液体的气闸门，复制人通过时两侧不会交换物质。",
+   "ver": 1
+  },
+  "1737859934": {
+   "en": "GasOverlay",
+   "zh": "气体概览",
+   "desc": "用不同颜色显示每种气体及其压力，默认按 F1 切换。",
+   "ver": 1
+  },
+  "1703611962": {
+   "en": "Bigger Building Menu",
+   "zh": "更大的建造菜单",
+   "desc": "把建筑分类的最大高度从 5 行提升到 8 行，减少滚动。",
+   "ver": 1
+  },
+  "1717526174": {
+   "en": "Plan Buildings Without Materials",
+   "zh": "无材料规划建造",
+   "desc": "允许用尚未拥有但已发现的材料下达建造订单，方便提前规划。",
+   "ver": 1
+  },
+  "1737893485": {
+   "en": "ChainedDeconstruction",
+   "zh": "连锁拆除",
+   "desc": "拆除一个已标记建筑时，自动拆除与之相连的同类建筑。",
+   "ver": 1
+  },
+  "2567122431": {
+   "en": "Waste Not, Want Not",
+   "zh": "不浪费不短缺",
+   "desc": "让复制人优先吃快变质的食物，并给冰箱和口粮箱增加新鲜度限制滑条。",
+   "ver": 1
+  },
+  "1706181611": {
+   "en": "Geyser Calculated Average Output Tooltip",
+   "zh": "间歇泉平均产量提示",
+   "desc": "在间歇泉提示中显示计入休眠期的平均产量，需先分析该间歇泉。",
+   "ver": 1
+  },
+  "1843965353": {
+   "en": "Mod Manager // by @Ony 👾",
+   "zh": "模组管理器",
+   "desc": "更全面地管理模组，检查并强制更新创意工坊模组。",
+   "ver": 1
+  },
+  "2815406414": {
+   "en": "True Tiles (texture mod)",
+   "zh": "真实瓷砖（材质）",
+   "desc": "把瓷砖外观替换为更真实的材质纹理。",
+   "ver": 1
+  },
+  "1833427385": {
+   "en": "WGSM - World Generation Settings Manager // by @Ony 👾",
+   "zh": "世界生成设置管理器",
+   "desc": "控制新世界生成哪些特质，免去反复重开刷图。",
+   "ver": 1
+  },
+  "1822160024": {
+   "en": "Wounded Go To Med Bed",
+   "zh": "伤员自动就医",
+   "desc": "受伤复制人自动前往可用医疗床，可用滑条控制触发血量。",
+   "ver": 1
+  },
+  "1854704869": {
+   "en": "Crack Reacher",
+   "zh": "缝隙可达",
+   "desc": "让复制人能挖掘并建造 4 格高房间的顶部与天花板。",
+   "ver": 1
+  },
+  "1715248368": {
+   "en": "[Vanilla + DLC] Deconstructable POI Props",
+   "zh": "可拆除遗迹道具",
+   "desc": "允许拆除所有遗迹（POI）装饰道具。",
+   "ver": 1
+  },
+  "2781902332": {
+   "en": "Element Captured Capsule",
+   "zh": "元素捕获胶囊",
+   "desc": "新增 5 种可建造胶囊，爆炸后捕获周围元素。",
+   "ver": 1
+  },
+  "1814341183": {
+   "en": "Blueprints",
+   "zh": "蓝图",
+   "desc": "复制粘贴建筑区域，并自动放置建造与挖掘命令。",
+   "ver": 1
+  },
+  "1832319118": {
+   "en": "Suppress Notifications",
+   "zh": "通知抑制",
+   "desc": "一键隐藏指定对象的警报、状态和伤害条。",
+   "ver": 1
+  },
+  "2997749628": {
+   "en": "Multiplayer Mod (Alpha)",
+   "zh": "多人联机（测试版）",
+   "desc": "多名玩家共同控制同一殖民地。",
+   "ver": 1
+  },
+  "1937854017": {
+   "en": "Clean Floors",
+   "zh": "干净地板",
+   "desc": "隐藏地板中间和角落的装饰碎片，让地面更整洁。",
+   "ver": 1
+  },
+  "1718888149": {
+   "en": "Better Air Filters",
+   "zh": "更好的空气过滤器",
+   "desc": "空气过滤器可以旋转，并能贴墙或天花板安装。",
+   "ver": 1
+  },
+  "1874600082": {
+   "en": "Efficient Supply",
+   "zh": "高效供应",
+   "desc": "优化供应任务，优先搬运大批量材料，减少往返。",
+   "ver": 1
+  },
+  "2590260868": {
+   "en": "Smart Drag Tool",
+   "zh": "智能拖拽工具",
+   "desc": "拖拽取消、拆除、挖掘时在屏幕上常驻显示宽高与格数。",
+   "ver": 1
+  },
+  "2634633299": {
+   "en": "[Vanilla + DLC] Combined Conduit Display",
+   "zh": "组合管道显示",
+   "desc": "在对应概览开启时，把管道、轨道与电线移到前景，方便查看连接关系。",
+   "ver": 3
+  },
+  "1848884654": {
+   "en": "Pliers",
+   "zh": "钳子",
+   "desc": "不用拆除就能断开或重连管线与电线的工具；官方已吸收类似功能。",
+   "ver": 3
+  },
+  "1928837153": {
+   "en": "Sandbox Tools",
+   "zh": "沙盒工具",
+   "desc": "增强沙盒模式：给拆除工具加过滤器，并给生成器增加更多选项。",
+   "ver": 3
+  },
+  "1907780517": {
+   "en": "Starmap Queue",
+   "zh": "星图队列",
+   "desc": "发现星图目的地后，自动为望远镜选择下一个研究目标。",
+   "ver": 3
+  },
+  "1840755803": {
+   "en": "Buildable Natural Tile",
+   "zh": "可建造自然砖块",
+   "desc": "允许建造任意固体元素的自然砖块，可配置，支持 DLC。",
+   "ver": 3
+  },
+  "3468585385": {
+   "en": "Blueprints Expanded",
+   "zh": "蓝图扩展",
+   "desc": "改进版蓝图模组，支持设置迁移与材料替换。",
+   "ver": 3
+  },
+  "1766168866": {
+   "en": "Half Door",
+   "zh": "半格门",
+   "desc": "只有半格大小的气闸门，造价与耗电减半，其余机制不变。",
+   "ver": 3
+  },
+  "1872111766": {
+   "en": "Favorite Resources // by @Ony 👾",
+   "zh": "收藏资源",
+   "desc": "只显示你真正关心的资源，并带图标，减少资源列表杂乱。",
+   "ver": 3
+  },
+  "1885337332": {
+   "en": "bottle emptier extend",
+   "zh": "瓶装倾倒器扩展",
+   "desc": "扩展瓶装液体倾倒器的功能。",
+   "ver": 3
+  },
+  "2054432034": {
+   "en": "Insulated Door",
+   "zh": "隔热门",
+   "desc": "新增隔热门，减少门两侧的热量交换。",
+   "ver": 3
+  },
+  "1863275516": {
+   "en": "Smart Mop // by @Ony 👾",
+   "zh": "智能拖把",
+   "desc": "一键对相邻所有地块下达拖地命令；按住 Shift 仍可单格拖地。",
+   "ver": 3
+  },
+  "1717999057": {
+   "en": "Dup Stats Configurator",
+   "zh": "复制人属性配置器",
+   "desc": "提供大量复制人生成设置，保持原版平衡，免去反复重随。",
+   "ver": 3
+  },
+  "3557584850": {
+   "en": "Ronivan's Legacy - Industrial Revolution",
+   "zh": "Ronivan 遗产：工业革命",
+   "desc": "纪念已故模组作者 Ronivan 的大型工业内容扩展。",
+   "ver": 3
+  },
+  "2527442674": {
+   "en": "Full Miner Yield",
+   "zh": "采矿全额产出",
+   "desc": "挖矿时获得完整资源产出，而不是原版的减半。",
+   "ver": 3
+  },
+  "1717534457": {
+   "en": "Wallpaper",
+   "zh": "壁纸",
+   "desc": "廉价的干墙式装饰建筑，可自由铺贴。",
+   "ver": 3
+  },
+  "1708823360": {
+   "en": "Flow Splitters",
+   "zh": "流量分离器",
+   "desc": "新增液体与气体分离器，把输入包一分为二同时送往两个输出。",
+   "ver": 3
+  },
+  "1735550356": {
+   "en": "Self-sealing Airlocks",
+   "zh": "自密封气闸",
+   "desc": "气闸设为自动时，阻止气体、液体和固体穿过门口。",
+   "ver": 3
+  },
+  "3179880371": {
+   "en": "The Capsules 2.0",
+   "zh": "胶囊 2.0",
+   "desc": "提供可装载复制人或物品的胶囊建筑，2.0 为独立版本。",
+   "ver": 3
+  },
+  "2128885110": {
+   "en": "AI Improvements",
+   "zh": "AI 改进",
+   "desc": "让复制人更聪明，减少卡住与无谓死亡。",
+   "ver": 3
+  },
+  "2552175137": {
+   "en": "Speed Control 202107",
+   "zh": "速度控制 202107",
+   "desc": "可配置游戏速度（1x/3x/10x 等）的速度控制模组更新版。",
+   "ver": 3
+  },
+  "3630759126": {
+   "en": "ONI Together: A Multiplayer Mod",
+   "zh": "ONI Together：多人联机",
+   "desc": "多名玩家共同控制同一个殖民地，支持 Steam 联机。",
+   "ver": 3
+  },
+  "2789182100": {
+   "en": "More Marble Sculptures",
+   "zh": "更多大理石雕塑",
+   "desc": "新增 14 件大理石雕塑，其中 12 件为大师级、1 件抽象。",
+   "ver": 3
+  },
+  "2947429297": {
+   "en": "Cluster Generation Manager [Vanilla/DLC]",
+   "zh": "星群生成管理器",
+   "desc": "精细控制星图生成：逐项调整星图上的资源与地点。",
+   "ver": 3
+  },
+  "1861107947": {
+   "en": "Customize Geyser",
+   "zh": "自定义间歇泉",
+   "desc": "添加或编辑各种间歇泉、喷口与火山，支持已有存档。",
+   "ver": 3
+  },
+  "1907824546": {
+   "en": "Butcher & Fishing Stations",
+   "zh": "屠宰与钓鱼站",
+   "desc": "新增屠宰站与钓鱼站，让牧场主控制数量并处理多余小动物。",
+   "ver": 3
+  },
+  "2086704949": {
+   "en": "Squirrel Wheel",
+   "zh": "松鼠轮",
+   "desc": "给树鼠增加可玩耍的松鼠轮建筑。",
+   "ver": 3
+  },
+  "2968583663": {
+   "en": "Pipe Flow Overlay",
+   "zh": "管道流量概览",
+   "desc": "在液体/气体/运输概览中显示流向箭头，帮助排查管道问题。",
+   "ver": 3
+  },
+  "2415088657": {
+   "en": "Enable achievements",
+   "zh": "启用成就",
+   "desc": "存档开过调试或损坏导致成就不可用时，用此模组重新启用成就。",
+   "ver": 3
+  },
+  "1845579729": {
+   "en": "Wall Pumps and Vents",
+   "zh": "墙壁泵与通风口",
+   "desc": "新增可当作墙壁使用的小型液体泵、气体泵与通风口。",
+   "ver": 3
+  },
+  "2051059692": {
+   "en": "Tiny Door",
+   "zh": "迷你门",
+   "desc": "只有一格大小的门，适合紧凑布局。",
+   "ver": 3
+  },
+  "1887986467": {
+   "en": "Smart Pumps",
+   "zh": "智能泵",
+   "desc": "新增三种后期泵，在特定场景下高效、精确地输送液体与气体。",
+   "ver": 3
+  },
+  "2549472747": {
+   "en": "Remove Sandbox Lock Mode",
+   "zh": "移除沙盒锁定",
+   "desc": "随时开关沙盒模式，移除“沙盒模式不能解锁成就”等限制。",
+   "ver": 3
+  },
+  "1737603705": {
+   "en": "FreeCamera",
+   "zh": "自由相机",
+   "desc": "无需调试模式即可把镜头移出地图边界，并缩小查看全图。",
+   "ver": 3
+  },
+  "1859560108": {
+   "en": "Simpler Pip Plant Rule (Vanilla/DLC)",
+   "zh": "简化树鼠种植规则",
+   "desc": "调整树鼠种植判定半径与最大数量，让种植规则更直观。",
+   "ver": 3
+  },
+  "2618339179": {
+   "en": "Freezer",
+   "zh": "冷冻柜",
+   "desc": "新增冷冻柜建筑，把食物保存在 -19°C 的深度冷冻状态。",
+   "ver": 3
+  },
+  "2732419691": {
+   "en": "Sealed Pump",
+   "zh": "密封手压泵",
+   "desc": "新增密封手压泵，阻止液体和气体进入，不与原版手压泵冲突。",
+   "ver": 3
+  },
+  "1732501619": {
+   "en": "Decor Lights",
+   "zh": "装饰灯",
+   "desc": "新增四种装饰灯：盐灯等，提供装饰度与照明。",
+   "ver": 3
+  },
+  "1866754178": {
+   "en": "Drains",
+   "zh": "排水口",
+   "desc": "",
+   "ver": 4
+  },
+  "1932765859": {
+   "en": "schedule shift",
+   "zh": "排班偏移",
+   "desc": "",
+   "ver": 4
+  },
+  "3369089274": {
+   "en": "Convenient Scheduling",
+   "zh": "便捷排班",
+   "desc": "",
+   "ver": 4
+  },
+  "2537508393": {
+   "en": "Immigrants Reroll",
+   "zh": "移民重抽",
+   "desc": "",
+   "ver": 4
+  },
+  "2551341883": {
+   "en": "Auto-Eject",
+   "zh": "自动弹出",
+   "desc": "",
+   "ver": 4
+  },
+  "2921809973": {
+   "en": "Backwalls",
+   "zh": "背景墙",
+   "desc": "",
+   "ver": 4
+  },
+  "2348079481": {
+   "en": "[Vanilla + DLC] Rooms Expanded",
+   "zh": "房间扩展",
+   "desc": "",
+   "ver": 4
+  },
+  "1872885565": {
+   "en": "No Research Alerts",
+   "zh": "无研究提示",
+   "desc": "",
+   "ver": 4
+  },
+  "1843647561": {
+   "en": "Settings Change Tool",
+   "zh": "设置批量修改工具",
+   "desc": "",
+   "ver": 4
+  },
+  "1706075206": {
+   "en": "Steel Ladder",
+   "zh": "钢梯",
+   "desc": "",
+   "ver": 4
+  },
+  "1704376369": {
+   "en": "Buildable POI Props",
+   "zh": "可建造遗迹道具",
+   "desc": "",
+   "ver": 4
+  },
+  "2722663035": {
+   "en": "Replace Floors",
+   "zh": "替换地板",
+   "desc": "",
+   "ver": 4
+  },
+  "2208398090": {
+   "en": "Traffic Visualizer",
+   "zh": "交通可视化",
+   "desc": "",
+   "ver": 4
+  },
+  "1983504552": {
+   "en": "Thermal Tooltips",
+   "zh": "热学提示",
+   "desc": "",
+   "ver": 4
+  },
+  "3172734005": {
+   "en": "Dupery Fixed",
+   "zh": "复制人性格修复",
+   "desc": "",
+   "ver": 4
+  },
+  "2542160819": {
+   "en": "Self-sealing Airlocks Revived",
+   "zh": "自密封气闸复活",
+   "desc": "",
+   "ver": 4
+  },
+  "1910961538": {
+   "en": "Aquatic Farm",
+   "zh": "水生农场",
+   "desc": "",
+   "ver": 4
+  },
+  "1872105871": {
+   "en": "Drywall Hides Pipes",
+   "zh": "干墙藏管",
+   "desc": "",
+   "ver": 4
+  },
+  "1897096779": {
+   "en": "Research Manager // by @Ony 👾",
+   "zh": "研究经理 // 作者：@Ony 👾",
+   "desc": "",
+   "ver": 4
+  },
+  "3130257075": {
+   "en": "Reveal Map",
+   "zh": "揭示地图",
+   "desc": "",
+   "ver": 4
+  },
+  "2982316671": {
+   "en": "Planning Tool",
+   "zh": "规划工具",
+   "desc": "",
+   "ver": 4
+  },
+  "2600818338": {
+   "en": "Material Selection Properties",
+   "zh": "材料属性选择",
+   "desc": "",
+   "ver": 4
+  },
+  "1703606095": {
+   "en": "Algae Grower",
+   "zh": "藻类种植器",
+   "desc": "",
+   "ver": 4
+  },
+  "1739635014": {
+   "en": "MaterialColor",
+   "zh": "材料着色",
+   "desc": "",
+   "ver": 4
+  },
+  "2012810337": {
+   "en": "Stairs",
+   "zh": "楼梯",
+   "desc": "",
+   "ver": 4
+  },
+  "2229356245": {
+   "en": "Germicidal UV Lamps",
+   "zh": "杀菌紫外线灯",
+   "desc": "",
+   "ver": 4
+  },
+  "1831438994": {
+   "en": "Critter Inventory",
+   "zh": "小动物清单",
+   "desc": "",
+   "ver": 4
+  },
+  "2660131829": {
+   "en": "Decor Pack I - Classy Glass",
+   "zh": "装饰包 I - 优雅玻璃",
+   "desc": "",
+   "ver": 4
+  },
+  "3231839363": {
+   "en": "Fast Insulated Self Sealing AirLock",
+   "zh": "快速隔热自密封气闸",
+   "desc": "",
+   "ver": 4
+  },
+  "3455710156": {
+   "en": "Visual Fixes N Tweaks",
+   "zh": "视觉修复与调整",
+   "desc": "",
+   "ver": 4
+  },
+  "1844888487": {
+   "en": "Smart Dig // by @Ony 👾",
+   "zh": "智能挖掘 // 作者：@Ony 👾",
+   "desc": "",
+   "ver": 4
+  },
+  "1854895085": {
+   "en": "The Duplicant Reacharound",
+   "zh": "复制人伸展",
+   "desc": "",
+   "ver": 4
+  },
+  "2839006500": {
+   "en": "Free Resource Buildings - Updated",
+   "zh": "免费资源建筑（更新）",
+   "desc": "",
+   "ver": 4
+  },
+  "1751123054": {
+   "en": "Floatation",
+   "zh": "漂浮",
+   "desc": "",
+   "ver": 4
+  },
+  "2875363453": {
+   "en": "More Small Sculptures",
+   "zh": "更多小雕塑",
+   "desc": "",
+   "ver": 4
+  },
+  "2313125589": {
+   "en": "No Mop Limits",
+   "zh": "无拖地限制",
+   "desc": "",
+   "ver": 4
+  },
+  "1715709940": {
+   "en": "Rotate Everything",
+   "zh": "旋转所有内容",
+   "desc": "",
+   "ver": 4
+  },
+  "1732534140": {
+   "en": "Double Sweeper Range",
+   "zh": "双扫雷器范围",
+   "desc": "",
+   "ver": 4
+  },
+  "2854869130": {
+   "en": "Mod Profile Manager [MPM]",
+   "zh": "模组配置管理器 [MPM]",
+   "desc": "",
+   "ver": 4
+  },
+  "3369395347": {
+   "en": "Geyser Control",
+   "zh": "间歇泉控制",
+   "desc": "",
+   "ver": 4
+  },
+  "1822071175": {
+   "en": "BalanceGasPumpConsumption",
+   "zh": "平衡气体泵耗电",
+   "desc": "",
+   "ver": 4
+  },
+  "1825146346": {
+   "en": "EmptyWorlds (SkyBlock)",
+   "zh": "空世界（空岛）",
+   "desc": "",
+   "ver": 4
+  },
+  "1871382174": {
+   "en": "Expanded Lights",
+   "zh": "扩展灯光",
+   "desc": "",
+   "ver": 4
+  },
+  "2129768894": {
+   "en": "PAUSE on ready to print",
+   "zh": "打印就绪时暂停",
+   "desc": "",
+   "ver": 4
+  },
+  "1863598374": {
+   "en": "Deselect New Materials",
+   "zh": "取消选择新材料",
+   "desc": "",
+   "ver": 4
+  },
+  "1801004057": {
+   "en": "Advanced Electrolyzers",
+   "zh": "高级电解器",
+   "desc": "",
+   "ver": 4
+  },
+  "1758223146": {
+   "en": "Stats Unlimited",
+   "zh": "无限属性",
+   "desc": "",
+   "ver": 4
+  },
+  "3059711743": {
+   "en": "Big Storage: Restoraged",
+   "zh": "大容量存储：重构",
+   "desc": "",
+   "ver": 4
+  },
+  "1820866530": {
+   "en": "Piped output",
+   "zh": "管道输出",
+   "desc": "",
+   "ver": 4
+  },
+  "1865119054": {
+   "en": "Schedule Master // by @Ony 👾",
+   "zh": "日程大师",
+   "desc": "",
+   "ver": 4
+  },
+  "1870696175": {
+   "en": "Better Deselect",
+   "zh": "更好的取消选择",
+   "desc": "",
+   "ver": 4
+  },
+  "2630036712": {
+   "en": "Pipette",
+   "zh": "吸管",
+   "desc": "",
+   "ver": 4
+  },
+  "2844843044": {
+   "en": "Drag Area More Visible",
+   "zh": "拖动区域更明显",
+   "desc": "",
+   "ver": 4
+  },
+  "2837919908": {
+   "en": "Rocketry Expanded",
+   "zh": "火箭扩展",
+   "desc": "",
+   "ver": 4
+  },
+  "1830166724": {
+   "en": "Achievement Enabler",
+   "zh": "成就解锁器",
+   "desc": "",
+   "ver": 4
+  },
+  "2059584551": {
+   "en": "Insulated Joint Plate",
+   "zh": "隔热接合板",
+   "desc": "",
+   "ver": 4
+  },
+  "2271373459": {
+   "en": "Map Overlay",
+   "zh": "地图概览",
+   "desc": "",
+   "ver": 4
+  },
+  "3047547550": {
+   "en": "Free Resource Buildings Branch",
+   "zh": "免费资源建筑分支",
+   "desc": "",
+   "ver": 4
+  },
+  "1717519620": {
+   "en": "Oil Well - Any Water",
+   "zh": "油井-任意水",
+   "desc": "",
+   "ver": 4
+  },
+  "1738906344": {
+   "en": "Conveyor Rail Filter",
+   "zh": "运输轨道过滤器",
+   "desc": "",
+   "ver": 4
+  },
+  "3301490799": {
+   "en": "Mass Move Tool",
+   "zh": "批量移动工具",
+   "desc": "",
+   "ver": 4
+  },
+  "3033409170": {
+   "en": "Piped Everything",
+   "zh": "全管道化",
+   "desc": "",
+   "ver": 4
+  },
+  "1820638089": {
+   "en": "Liquid Bottler",
+   "zh": "液体装瓶器",
+   "desc": "",
+   "ver": 4
+  },
+  "2632758219": {
+   "en": "Rational Priority",
+   "zh": "理性优先级",
+   "desc": "",
+   "ver": 4
+  },
+  "1702980293": {
+   "en": "Colorful Shinebugs",
+   "zh": "多彩发光虫",
+   "desc": "",
+   "ver": 4
+  },
+  "1742045344": {
+   "en": "Player Controlled Switch",
+   "zh": "玩家控制开关",
+   "desc": "",
+   "ver": 4
+  },
+  "1285243247": {
+   "en": "Extra Large Map",
+   "zh": "超大世界",
+   "desc": "",
+   "ver": 4
+  },
+  "2949194697": {
+   "en": "Athletic Manual Generator",
+   "zh": "运动手动发电机",
+   "desc": "",
+   "ver": 4
+  },
+  "2556074790": {
+   "en": "[Vanilla + DLC] Better Air Filters updated",
+   "zh": "更好的空气过滤器（更新）",
+   "desc": "",
+   "ver": 4
+  },
+  "3682732647": {
+   "en": "Duplicant Status Bar - All DLC Status HUD",
+   "zh": "复制人状态栏",
+   "desc": "",
+   "ver": 4
+  },
+  "1748601256": {
+   "en": "Longer Bridges",
+   "zh": "更长的桥",
+   "desc": "",
+   "ver": 4
+  },
+  "2629866529": {
+   "en": "Pliers 2021",
+   "zh": "钳子 2021",
+   "desc": "",
+   "ver": 4
+  },
+  "2380984533": {
+   "en": "Multiple Power Generator",
+   "zh": "多联发电机",
+   "desc": "",
+   "ver": 4
+  },
+  "1822175925": {
+   "en": "Faster Jetpacks",
+   "zh": "更快的喷气背包",
+   "desc": "",
+   "ver": 4
+  },
+  "1794510050": {
+   "en": "AllBiomesWorld - Fuleria",
+   "zh": "全生物群系世界-富勒利亚",
+   "desc": "",
+   "ver": 4
+  },
+  "1818138009": {
+   "en": "Customize Buildings (more capacity, less dupes)",
+   "zh": "自定义建筑（更大容量、更少复制人）",
+   "desc": "",
+   "ver": 4
+  },
+  "2950117755": {
+   "en": "Wrangle & Carry",
+   "zh": "捕捉与搬运",
+   "desc": "",
+   "ver": 4
+  },
+  "1732578172": {
+   "en": "Paint Walls",
+   "zh": "粉刷墙壁",
+   "desc": "",
+   "ver": 4
+  },
+  "2539984678": {
+   "en": "Rebuildable AETN",
+   "zh": "可重建反熵热量中和器",
+   "desc": "",
+   "ver": 4
+  },
+  "2688074001": {
+   "en": "Suit Recharger",
+   "zh": "宇航服充电器",
+   "desc": "",
+   "ver": 4
+  },
+  "1873476551": {
+   "en": "Storage Pod",
+   "zh": "储物舱",
+   "desc": "",
+   "ver": 4
+  },
+  "2119648603": {
+   "en": "Font Loader for Traditional Chinese",
+   "zh": "繁体中文字体加载器",
+   "desc": "",
+   "ver": 4
+  },
+  "2263043737": {
+   "en": "Instant Sandbox",
+   "zh": "即时沙盒",
+   "desc": "",
+   "ver": 4
+  },
+  "2968184715": {
+   "en": "Portal Network",
+   "zh": "传送门网络",
+   "desc": "",
+   "ver": 4
+  },
+  "2891895988": {
+   "en": "Closest Material",
+   "zh": "最近材料",
+   "desc": "",
+   "ver": 4
+  },
+  "1971998416": {
+   "en": "automatic harvest",
+   "zh": "自动收获",
+   "desc": "",
+   "ver": 4
+  },
+  "1930918856": {
+   "en": "Solar System Worlds",
+   "zh": "太阳系星球",
+   "desc": "",
+   "ver": 4
+  },
+  "3599672848": {
+   "en": "True Tiles Material Pack",
+   "zh": "真实瓷砖材质包",
+   "desc": "",
+   "ver": 4
+  },
+  "2558292946": {
+   "en": "Hideable Heavy-Watt",
+   "zh": "可隐藏重型电线",
+   "desc": "",
+   "ver": 4
+  },
+  "3657612749": {
+   "en": "Better Dupe Assignment",
+   "zh": "更好的复制人任务分配",
+   "desc": "",
+   "ver": 4
+  },
+  "1979475408": {
+   "en": "Asphalt Tile",
+   "zh": "沥青砖",
+   "desc": "",
+   "ver": 4
+  },
+  "1729816134": {
+   "en": "Refined Metals Usable As Raw Metals",
+   "zh": "精炼金属可作原料金属",
+   "desc": "",
+   "ver": 4
+  },
+  "2582905897": {
+   "en": "Baator",
+   "zh": "巴托",
+   "desc": "",
+   "ver": 4
+  },
+  "2631833478": {
+   "en": "Automatic Geyser Calculation",
+   "zh": "间歇泉自动计算",
+   "desc": "",
+   "ver": 4
+  },
+  "1708809748": {
+   "en": "Critical Notification Pauser",
+   "zh": "关键通知暂停",
+   "desc": "",
+   "ver": 4
+  },
+  "3430960564": {
+   "en": "Transit Tubes Expanded",
+   "zh": "运输管扩展",
+   "desc": "",
+   "ver": 4
+  },
+  "3487819075": {
+   "en": "True Tiles Skin Selector",
+   "zh": "真实瓷砖皮肤选择器",
+   "desc": "",
+   "ver": 4
+  },
+  "2373109589": {
+   "en": "Rest for the Weary",
+   "zh": "为疲惫者提供休息",
+   "desc": "",
+   "ver": 4
+  },
+  "1837883076": {
+   "en": "Buildable Dirt Tile",
+   "zh": "可建造泥土砖",
+   "desc": "",
+   "ver": 4
+  },
+  "2650613352": {
+   "en": "Piped Super Computer (Advanced Research Station -- Water input Continued)",
+   "zh": "管道超级计算机",
+   "desc": "",
+   "ver": 4
+  },
+  "1852314427": {
+   "en": "Compact Info Cards",
+   "zh": "紧凑信息卡",
+   "desc": "",
+   "ver": 4
+  },
+  "2366597538": {
+   "en": "Piped Deodorizer",
+   "zh": "管道除臭器",
+   "desc": "",
+   "ver": 4
+  },
+  "3637202410": {
+   "en": "MAGNET!!!",
+   "zh": "磁铁！！！",
+   "desc": "",
+   "ver": 4
+  },
+  "2548787152": {
+   "en": "Powerless Deodorizers",
+   "zh": "无电除臭器",
+   "desc": "",
+   "ver": 4
+  },
+  "2610275728": {
+   "en": "Threshold Walls",
+   "zh": "门槛墙",
+   "desc": "",
+   "ver": 4
+  },
+  "3135906971": {
+   "en": "Skill Queue",
+   "zh": "技能队列",
+   "desc": "",
+   "ver": 4
+  },
+  "1706142008": {
+   "en": "Mosaic Tile",
+   "zh": "马赛克砖",
+   "desc": "",
+   "ver": 4
+  },
+  "1711115962": {
+   "en": "Infinite Liquid/Gas Sources",
+   "zh": "无限液体/气体源",
+   "desc": "",
+   "ver": 4
+  },
+  "2154537340": {
+   "en": "Don't Idle in Doors",
+   "zh": "不要在门口停留",
+   "desc": "",
+   "ver": 4
+  },
+  "1708810461": {
+   "en": "Fervine",
+   "zh": "炽藤",
+   "desc": "",
+   "ver": 4
+  },
+  "2869608898": {
+   "en": "Bio-Inks: Rechargeable Printing Pod",
+   "zh": "生物墨水",
+   "desc": "",
+   "ver": 4
+  },
+  "3392404591": {
+   "en": "Supply to Closest",
+   "zh": "供应到最近处",
+   "desc": "",
+   "ver": 4
+  },
+  "2837000215": {
+   "en": "Missing Element Textures",
+   "zh": "缺失元素材质",
+   "desc": "",
+   "ver": 4
+  },
+  "2219686881": {
+   "en": "Better Multitool Animations",
+   "zh": "更好的多功能工具动画",
+   "desc": "",
+   "ver": 4
+  },
+  "3196698830": {
+   "en": "Conveyor Tile",
+   "zh": "传送带砖",
+   "desc": "",
+   "ver": 4
+  },
+  "2679005270": {
+   "en": "Worn Suit doesn't drop Canister & Suit Docks Tune-Up",
+   "zh": "破损宇航服不掉氧气罐 / 挂架调整",
+   "desc": "",
+   "ver": 4
+  },
+  "2126548651": {
+   "en": "Stirling Engine",
+   "zh": "斯特林发动机",
+   "desc": "",
+   "ver": 4
+  },
+  "2135682628": {
+   "en": "Build Straight Up",
+   "zh": "垂直建造",
+   "desc": "",
+   "ver": 4
+  },
+  "1843550325": {
+   "en": "Hatch Morphs",
+   "zh": "哈奇变种",
+   "desc": "",
+   "ver": 4
+  },
+  "2356326908": {
+   "en": "Wireless Power",
+   "zh": "无线电力",
+   "desc": "",
+   "ver": 4
+  },
+  "2524767809": {
+   "en": "Bottle Emptier Variable Size",
+   "zh": "可调容量倒瓶器",
+   "desc": "",
+   "ver": 4
+  },
+  "1850356486": {
+   "en": "Insulated Farm Tiles",
+   "zh": "隔热农用砖",
+   "desc": "",
+   "ver": 4
+  },
+  "1873666181": {
+   "en": "ImbaStorages",
+   "zh": "超模储物",
+   "desc": "",
+   "ver": 4
+  },
+  "1847165596": {
+   "en": "I Love Slicksters - Morphs !",
+   "zh": "我爱滑头威-变种",
+   "desc": "",
+   "ver": 4
+  },
+  "2407398520": {
+   "en": "Custom Reservoirs",
+   "zh": "自定义储液库",
+   "desc": "",
+   "ver": 4
+  },
+  "1706061612": {
+   "en": "Marble Tile",
+   "zh": "大理石砖",
+   "desc": "",
+   "ver": 4
+  },
+  "2965547030": {
+   "en": "Skills Master // by @Ony 👾",
+   "zh": "技能大师",
+   "desc": "",
+   "ver": 4
+  },
+  "2041219184": {
+   "en": "Debug Console // by @Ony 👾",
+   "zh": "调试控制台",
+   "desc": "",
+   "ver": 4
+  },
+  "2163720966": {
+   "en": "Adjustable Coolers",
+   "zh": "可调冷却器",
+   "desc": "",
+   "ver": 4
+  },
+  "2795878144": {
+   "en": "Space Radiator",
+   "zh": "太空散热器",
+   "desc": "",
+   "ver": 4
+  },
+  "2556517152": {
+   "en": "Plastic Door",
+   "zh": "塑料门",
+   "desc": "",
+   "ver": 4
+  },
+  "3434920353": {
+   "en": "Insulated Joint Plate [FIXED]",
+   "zh": "隔热接合板[修复]",
+   "desc": "",
+   "ver": 4
+  },
+  "1823182964": {
+   "en": "Palmera Tree",
+   "zh": "棕榈树",
+   "desc": "",
+   "ver": 4
+  },
+  "1972768699": {
+   "en": "Priority Zero",
+   "zh": "零优先级",
+   "desc": "",
+   "ver": 4
+  },
+  "1882896929": {
+   "en": "Giant Doors",
+   "zh": "巨型门",
+   "desc": "",
+   "ver": 4
+  },
+  "1878592057": {
+   "en": "CustomTemperatureOverlay",
+   "zh": "自定义温度概览",
+   "desc": "",
+   "ver": 4
+  },
+  "1718226085": {
+   "en": "Wireless Automation",
+   "zh": "无线自动化",
+   "desc": "",
+   "ver": 4
+  },
+  "3204363352": {
+   "en": "More Emotions",
+   "zh": "更多表情",
+   "desc": "",
+   "ver": 4
+  },
+  "2642931981": {
+   "en": "Refresh Printing Pod",
+   "zh": "刷新打印舱",
+   "desc": "",
+   "ver": 4
+  },
+  "1970894610": {
+   "en": "Mineral Processing - Metallurgy",
+   "zh": "矿物处理-冶金",
+   "desc": "",
+   "ver": 4
+  },
+  "2888290233": {
+   "en": "Dupes Machinery",
+   "zh": "复制人机械",
+   "desc": "",
+   "ver": 4
+  },
+  "1888643088": {
+   "en": "telescope auto research",
+   "zh": "望远镜自动研究",
+   "desc": "",
+   "ver": 4
+  },
+  "2021324045": {
+   "en": "Dupes Refrigeration",
+   "zh": "复制人制冷",
+   "desc": "",
+   "ver": 4
+  },
+  "3848465161": {
+   "en": "Automatic Geyser Calculation",
+   "zh": "自动间歇泉计算",
+   "desc": "",
+   "ver": 7
+  },
+  "3847957399": {
+   "en": "Panel Scale",
+   "zh": "面板缩放",
+   "desc": "",
+   "ver": 8
+  },
+  "1830443217": {
+   "en": "Travel tube crossing wall and ladder",
+   "zh": "穿墙与梯子的运输管道",
+   "desc": "",
+   "ver": 9
+  },
+  "2206905516": {
+   "en": "Smart Egg Incubator(DLC Compatible)",
+   "zh": "智能孵蛋器（兼容DLC）",
+   "desc": "",
+   "ver": 9
+  },
+  "3542667178": {
+   "en": "Better Repair",
+   "zh": "更好的维修",
+   "desc": "",
+   "ver": 9
+  },
+  "3028181310": {
+   "en": "Advanced Flow Management",
+   "zh": "高级流量管理",
+   "desc": "",
+   "ver": 9
+  },
+  "2536616489": {
+   "en": "[DLC+Vanilla]Travel Tube Anywhere",
+   "zh": "随处可建运输管道（本体+DLC）",
+   "desc": "",
+   "ver": 9
+  },
+  "1934934314": {
+   "en": "Advanced Generators",
+   "zh": "高级发电机",
+   "desc": "",
+   "ver": 9
+  },
+  "3303494244": {
+   "en": "Chain Tool",
+   "zh": "连锁工具",
+   "desc": "",
+   "ver": 9
+  },
+  "3096204182": {
+   "en": "Giga-watt Wire",
+   "zh": "千兆瓦电线",
+   "desc": "",
+   "ver": 9
+  },
+  "2765256496": {
+   "en": "AI Controlled Rockets (DLC)",
+   "zh": "AI 控制火箭（DLC）",
+   "desc": "",
+   "ver": 9
+  },
+  "2806200110": {
+   "en": "High Pressure Applications",
+   "zh": "高压应用",
+   "desc": "",
+   "ver": 9
+  },
+  "2554708805": {
+   "en": "Choose Neural Vacillator",
+   "zh": "选择神经振荡器",
+   "desc": "",
+   "ver": 9
+  },
+  "3513358591": {
+   "en": "Omnificia Asteroid",
+   "zh": "全能小行星",
+   "desc": "",
+   "ver": 9
+  },
+  "3231749807": {
+   "en": "Fast Door",
+   "zh": "快速门",
+   "desc": "",
+   "ver": 9
+  },
+  "2883096049": {
+   "en": "[Vanilla + DLC] Signs, Tags and Ribbons",
+   "zh": "标志、标签与丝带（本体+DLC）",
+   "desc": "",
+   "ver": 9
+  },
+  "2093302246": {
+   "en": "Airtight/Airlock Door With Half Door",
+   "zh": "带半门的密闭/气闸门",
+   "desc": "",
+   "ver": 9
+  },
+  "1729316811": {
+   "en": "Happy digging: Dwarf Edition",
+   "zh": "快乐挖掘：矮人版",
+   "desc": "",
+   "ver": 9
+  },
+  "2787598894": {
+   "en": "The Golden Throne (Buffed gold lavatories)",
+   "zh": "黄金王座（强化金马桶）",
+   "desc": "",
+   "ver": 9
+  },
+  "1861473661": {
+   "en": "Autosave Drag Fix",
+   "zh": "自动保存卡顿修复",
+   "desc": "",
+   "ver": 9
+  },
+  "2880433226": {
+   "en": "Grouped Resources",
+   "zh": "资源分组",
+   "desc": "",
+   "ver": 9
+  },
+  "3636360749": {
+   "en": "Auto Connect: Power",
+   "zh": "自动连接：电力",
+   "desc": "",
+   "ver": 9
+  },
+  "3746576803": {
+   "en": "Too Many Dupes",
+   "zh": "复制人太多了",
+   "desc": "",
+   "ver": 9
+  },
+  "2603191165": {
+   "en": "Deconstructable Mini-Pod",
+   "zh": "可拆除的迷你打印舱",
+   "desc": "",
+   "ver": 9
+  },
+  "1706080287": {
+   "en": "Show Industrial Machinery Tag",
+   "zh": "显示工业机械标签",
+   "desc": "",
+   "ver": 9
+  },
+  "2119934242": {
+   "en": "Advanced Space Cooler",
+   "zh": "高级太空冷却器",
+   "desc": "",
+   "ver": 9
+  },
+  "2018048391": {
+   "en": "SuperSmartBattery[Vanilla+DLC]",
+   "zh": "超级智能电池（本体+DLC）",
+   "desc": "",
+   "ver": 9
+  },
+  "2962220957": {
+   "en": "Modify Difficulty Settings",
+   "zh": "修改难度设置",
+   "desc": "",
+   "ver": 9
+  },
+  "3390581599": {
+   "en": "Decor Pack S - Winters Delight",
+   "zh": "装饰包S：冬日喜悦",
+   "desc": "",
+   "ver": 9
+  },
+  "2555723006": {
+   "en": "Rotate Buildings",
+   "zh": "旋转建筑",
+   "desc": "",
+   "ver": 9
+  },
+  "2818855295": {
+   "en": "Canned Food",
+   "zh": "罐头食品",
+   "desc": "",
+   "ver": 9
+  },
+  "3430682737": {
+   "en": "Voidria",
+   "zh": "虚空星",
+   "desc": "",
+   "ver": 9
+  },
+  "1730126196": {
+   "en": "Pipe Pressure Valve",
+   "zh": "管道压力阀",
+   "desc": "",
+   "ver": 9
+  },
+  "1989737447": {
+   "en": "Default Building Settings",
+   "zh": "默认建筑设置",
+   "desc": "",
+   "ver": 9
+  },
+  "1870540864": {
+   "en": "DraggableUI",
+   "zh": "可拖动界面",
+   "desc": "",
+   "ver": 9
+  },
+  "1706161210": {
+   "en": "Suit Docks Store 75kg Oxygen",
+   "zh": "服装存放处储存75kg氧气",
+   "desc": "",
+   "ver": 9
+  },
+  "1959130035": {
+   "en": "No Pointless Scrollbars",
+   "zh": "去除无意义滚动条",
+   "desc": "",
+   "ver": 9
+  },
+  "2169776807": {
+   "en": "Clarified Max Decor",
+   "zh": "显示最大装饰度",
+   "desc": "",
+   "ver": 9
+  },
+  "3462174357": {
+   "en": "Real Time Clock",
+   "zh": "实时时钟",
+   "desc": "",
+   "ver": 9
+  },
+  "3384457117": {
+   "en": "Instant Switch Toggle",
+   "zh": "瞬间开关切换",
+   "desc": "",
+   "ver": 9
+  },
+  "3749231019": {
+   "en": "Natural Construction - Tiles & Backwalls",
+   "zh": "自然建造：瓷砖与背景墙",
+   "desc": "",
+   "ver": 9
+  },
+  "3664750796": {
+   "en": "Grip Now Included",
+   "zh": "现已包含抓手",
+   "desc": "",
+   "ver": 9
+  },
+  "1818145851": {
+   "en": "Customize Plants",
+   "zh": "自定义植物",
+   "desc": "",
+   "ver": 9
+  },
+  "2462402015": {
+   "en": "Passive Gas Vent Input",
+   "zh": "被动式排气口输入",
+   "desc": "",
+   "ver": 9
+  },
+  "2032187035": {
+   "en": "Popup Control",
+   "zh": "弹窗控制",
+   "desc": "",
+   "ver": 9
+  },
+  "3586927171": {
+   "en": "Water Gate",
+   "zh": "水闸门",
+   "desc": "",
+   "ver": 9
+  },
+  "2593265755": {
+   "en": "Fan Tiles",
+   "zh": "风扇瓷砖",
+   "desc": "",
+   "ver": 9
+  },
+  "1909037839": {
+   "en": "Clean HUD",
+   "zh": "简洁HUD",
+   "desc": "",
+   "ver": 9
+  },
+  "2684601534": {
+   "en": "Dismantle the rocket",
+   "zh": "拆除火箭",
+   "desc": "",
+   "ver": 9
+  },
+  "3113986230": {
+   "en": "Wall Pumps - Fixed",
+   "zh": "墙壁泵（修复版）",
+   "desc": "",
+   "ver": 9
+  },
+  "2661907148": {
+   "en": "Chemical Processing: Industrial Overhaul Edition",
+   "zh": "化学加工：工业大修版",
+   "desc": "",
+   "ver": 9
+  },
+  "3405454008": {
+   "en": "Stats Unlimited Fixed",
+   "zh": "属性无限（修复版）",
+   "desc": "",
+   "ver": 9
+  },
+  "1981435171": {
+   "en": "Fan Tiles",
+   "zh": "风扇瓷砖",
+   "desc": "",
+   "ver": 10
+  },
+  "1967921388": {
+   "en": "Stock Bug Fix",
+   "zh": "原版Bug修复",
+   "desc": "",
+   "ver": 10
+  },
+  "2037089892": {
+   "en": "Trashcans",
+   "zh": "垃圾桶",
+   "desc": "",
+   "ver": 10
+  },
+  "2451195132": {
+   "en": "Insulated Radbolt Joint Plate",
+   "zh": "隔热辐射粒子接合板",
+   "desc": "",
+   "ver": 10
+  },
+  "3505882053": {
+   "en": "Better Wires",
+   "zh": "更好的电线",
+   "desc": "",
+   "ver": 10
+  },
+  "3145815349": {
+   "en": "Advanced Coolers",
+   "zh": "高级冷却器",
+   "desc": "",
+   "ver": 10
+  },
+  "2073611052": {
+   "en": "MiniBase",
+   "zh": "迷你基地",
+   "desc": "",
+   "ver": 10
+  },
+  "1885140949": {
+   "en": "Carbon Revolution",
+   "zh": "碳革命",
+   "desc": "",
+   "ver": 10
+  },
+  "1911094447": {
+   "en": "Any Starting Dupe",
+   "zh": "任意初始复制人",
+   "desc": "",
+   "ver": 10
+  },
+  "1717499632": {
+   "en": "Less Waste From Jetpacks",
+   "zh": "喷气背包更少浪费",
+   "desc": "",
+   "ver": 10
+  },
+  "1868495239": {
+   "en": "Huge Battery",
+   "zh": "巨型电池",
+   "desc": "",
+   "ver": 10
+  },
+  "1914501780": {
+   "en": "Food Supply Tooltips",
+   "zh": "食物供应提示",
+   "desc": "",
+   "ver": 10
+  },
+  "1899088142": {
+   "en": "Carousel [for older game versions]",
+   "zh": "旋转木马[旧版本]",
+   "desc": "",
+   "ver": 10
+  },
+  "2359640901": {
+   "en": "Rename Asteroids",
+   "zh": "重命名小行星",
+   "desc": "",
+   "ver": 10
+  },
+  "2053191586": {
+   "en": "New Infinite Sources[Stop updating]",
+   "zh": "新无限资源[停止更新]",
+   "desc": "",
+   "ver": 10
+  },
+  "2193798307": {
+   "en": "AutoHarvest",
+   "zh": "自动收获",
+   "desc": "",
+   "ver": 10
+  },
+  "2808978019": {
+   "en": "Hold Construction",
+   "zh": "暂停建造",
+   "desc": "",
+   "ver": 10
+  },
+  "2797484988": {
+   "en": "Portal Cube",
+   "zh": "传送门方块",
+   "desc": "",
+   "ver": 10
+  },
+  "2383900750": {
+   "en": "[Vanilla + DLC] Conveyor Rail Display",
+   "zh": "[原版+DLC]传送带显示",
+   "desc": "",
+   "ver": 10
+  },
+  "1913589787": {
+   "en": "Big Storage",
+   "zh": "大容量存储",
+   "desc": "",
+   "ver": 10
+  },
+  "3114318122": {
+   "en": "Travel Tube Crossing Ladder",
+   "zh": "跨梯运输管",
+   "desc": "",
+   "ver": 10
+  },
+  "1733560461": {
+   "en": "Meteor Defense Laser",
+   "zh": "流星防御激光",
+   "desc": "",
+   "ver": 10
+  },
+  "2277619848": {
+   "en": "No Sensor Limits",
+   "zh": "传感器无限制",
+   "desc": "",
+   "ver": 10
+  },
+  "1875446986": {
+   "en": "Bleachstone Refinery",
+   "zh": "漂白石精炼厂",
+   "desc": "",
+   "ver": 10
+  },
+  "1766302971": {
+   "en": "No Leaky Walls",
+   "zh": "不漏水的墙",
+   "desc": "",
+   "ver": 10
+  },
+  "1840237194": {
+   "en": "AlternateFastSpeed - 1x 5x 10x",
+   "zh": "备选快速速度-1x 5x 10x",
+   "desc": "",
+   "ver": 10
+  },
+  "2093080114": {
+   "en": "Unrestricted Transit Tubes",
+   "zh": "无限制运输管",
+   "desc": "",
+   "ver": 10
+  },
+  "3303976854": {
+   "en": "True Spices (texture mod)",
+   "zh": "真实香料（材质模组）",
+   "desc": "",
+   "ver": 10
+  },
+  "2713769536": {
+   "en": "Temperature Controller",
+   "zh": "温度控制器",
+   "desc": "",
+   "ver": 10
+  },
+  "2433887112": {
+   "en": "Workshop Profiles",
+   "zh": "工坊配置",
+   "desc": "",
+   "ver": 10
+  },
+  "1891350955": {
+   "en": "Puft Morphs",
+   "zh": "帕夫变种",
+   "desc": "",
+   "ver": 10
+  },
+  "1911357229": {
+   "en": "Diseases Restored",
+   "zh": "疾病恢复",
+   "desc": "",
+   "ver": 10
+  },
+  "1722760223": {
+   "en": "Reset Build Priority",
+   "zh": "重置建造优先级",
+   "desc": "",
+   "ver": 10
+  },
+  "3333197339": {
+   "en": "Priority Master // by @Ony 👾",
+   "zh": "优先级大师 // by @Ony 👾",
+   "desc": "",
+   "ver": 10
+  },
+  "2794010196": {
+   "en": "Dumping Sign",
+   "zh": "倾倒标志",
+   "desc": "",
+   "ver": 10
+  },
+  "1735543242": {
+   "en": "Stop Sublimation While In Storage",
+   "zh": "储存时停止升华",
+   "desc": "",
+   "ver": 10
+  },
+  "3582340906": {
+   "en": "Buildable Natural Tile – Fix",
+   "zh": "可建造自然砖块-修复",
+   "desc": "",
+   "ver": 10
+  },
+  "2897886291": {
+   "en": "Sweep Zones",
+   "zh": "清扫区域",
+   "desc": "",
+   "ver": 10
+  },
+  "2432751162": {
+   "en": "Wild Planter Box",
+   "zh": "野生种植箱",
+   "desc": "",
+   "ver": 10
+  },
+  "1879993030": {
+   "en": "Repeat Last Build // by @Ony 👾",
+   "zh": "重复上次建造 // by @Ony 👾",
+   "desc": "",
+   "ver": 10
+  },
+  "2381541381": {
+   "en": "Egg Cryopreservation",
+   "zh": "蛋冷冻保存",
+   "desc": "",
+   "ver": 10
+  },
+  "1991239137": {
+   "en": "Micro Transformer",
+   "zh": "微型变压器",
+   "desc": "",
+   "ver": 10
+  },
+  "1872801058": {
+   "en": "Raincheck (Printing Pod Time Refund)",
+   "zh": "延期（打印舱时间返还）",
+   "desc": "",
+   "ver": 10
+  },
+  "1946209956": {
+   "en": "Fashionistic",
+   "zh": "时尚达人",
+   "desc": "",
+   "ver": 10
+  },
+  "3755915137": {
+   "en": "Fast Insulated Self Sealing AirLock Continued",
+   "zh": "快速隔热自封气闸-续",
+   "desc": "",
+   "ver": 10
+  },
+  "1737690640": {
+   "en": "High Flow Storage",
+   "zh": "高流量存储",
+   "desc": "",
+   "ver": 10
+  },
+  "2836891707": {
+   "en": "AutomaticMetalRefinery",
+   "zh": "自动金属精炼厂",
+   "desc": "",
+   "ver": 10
+  },
+  "2562813586": {
+   "en": "Custom Generators",
+   "zh": "自定义发电机",
+   "desc": "",
+   "ver": 10
+  },
+  "1737903327": {
+   "en": "DisplayAllTemps",
+   "zh": "显示所有温度",
+   "desc": "",
+   "ver": 10
+  },
+  "2732972618": {
+   "en": "Clean Deconstruction",
+   "zh": "清洁拆除",
+   "desc": "",
+   "ver": 10
+  },
+  "3284635963": {
+   "en": "Mods Presets Organizer (MPOrganizer) // by @Ony 👾",
+   "zh": "模组预设管理器 // by @Ony 👾",
+   "desc": "",
+   "ver": 10
+  },
+  "2883629440": {
+   "en": "Dupes Engineering",
+   "zh": "复制人工程",
+   "desc": "",
+   "ver": 10
+  },
+  "2151864710": {
+   "en": "Pip Morphs",
+   "zh": "树鼠变种",
+   "desc": "",
+   "ver": 10
+  },
+  "3305595229": {
+   "en": "Build Over Plants",
+   "zh": "在植物上建造",
+   "desc": "",
+   "ver": 10
+  },
+  "1797345263": {
+   "en": "Neon Eden",
+   "zh": "霓虹伊甸",
+   "desc": "",
+   "ver": 11
+  },
+  "2761462871": {
+   "en": "Rover's Recharger",
+   "zh": "漫游者充电器",
+   "desc": "",
+   "ver": 11
+  },
+  "2013164217": {
+   "en": "System Clock",
+   "zh": "系统时钟",
+   "desc": "",
+   "ver": 11
+  },
+  "1703400426": {
+   "en": "Debug Does Not Discover Map",
+   "zh": "调试不揭示地图",
+   "desc": "",
+   "ver": 11
+  },
+  "3734826909": {
+   "en": "Search Overlay (Material Search Overlay)",
+   "zh": "搜索覆盖层（材料搜索）",
+   "desc": "",
+   "ver": 11
+  },
+  "2557346794": {
+   "en": "Sharing Is Caring",
+   "zh": "分享即关怀",
+   "desc": "",
+   "ver": 11
+  },
+  "2836853288": {
+   "en": "AutomaticDesalinator",
+   "zh": "自动脱盐器",
+   "desc": "",
+   "ver": 11
+  },
+  "2834936494": {
+   "en": "Forbid Items",
+   "zh": "禁用物品",
+   "desc": "",
+   "ver": 11
+  },
+  "1938117526": {
+   "en": "Mechanics Station",
+   "zh": "机械站",
+   "desc": "",
+   "ver": 11
+  },
+  "2263396355": {
+   "en": "Drecko Morphs",
+   "zh": "毛鳞壁虎变种",
+   "desc": "",
+   "ver": 11
+  },
+  "1992978572": {
+   "en": "Deconstruct Only Buildings",
+   "zh": "仅拆除建筑",
+   "desc": "",
+   "ver": 11
+  },
+  "3837112063": {
+   "en": "Moono",
+   "zh": "月诺",
+   "desc": "",
+   "ver": 11
+  },
+  "3164212090": {
+   "en": "Build Menu Search Quick Select Hotkeys",
+   "zh": "建造菜单搜索与快速选择热键",
+   "desc": "",
+   "ver": 11
+  },
+  "2627472154": {
+   "en": "IceBox",
+   "zh": "冰箱",
+   "desc": "",
+   "ver": 11
+  },
+  "3743010929": {
+   "en": "Omnificia II",
+   "zh": "万物工坊 II",
+   "desc": "",
+   "ver": 11
+  },
+  "3286559448": {
+   "en": "Bubbles Bathtub",
+   "zh": "泡泡浴缸",
+   "desc": "",
+   "ver": 11
+  },
+  "2893508694": {
+   "en": "Food Poisoning Dies In Pure Water",
+   "zh": "食物中毒在纯水中消亡",
+   "desc": "",
+   "ver": 11
+  },
+  "1834180425": {
+   "en": "Hyper Reservoirs (Vanilla/DLC)",
+   "zh": "超级水库（原版/DLC）",
+   "desc": "",
+   "ver": 11
+  },
+  "3382061617": {
+   "en": "MiniBase Forever Edition",
+   "zh": "迷你基地永久版",
+   "desc": "",
+   "ver": 11
+  },
+  "3024728464": {
+   "en": "Extended Building Width",
+   "zh": "扩展建筑宽度",
+   "desc": "",
+   "ver": 11
+  },
+  "2982985962": {
+   "en": "Auto Suit Delivery",
+   "zh": "自动送服",
+   "desc": "",
+   "ver": 11
+  },
+  "2350553957": {
+   "en": "Smelter",
+   "zh": "熔炉",
+   "desc": "",
+   "ver": 11
+  },
+  "1938747693": {
+   "en": "Thermal Interface Plate",
+   "zh": "热界面板",
+   "desc": "",
+   "ver": 11
+  },
+  "1716259377": {
+   "en": "Power Tweaks",
+   "zh": "电力调整",
+   "desc": "",
+   "ver": 11
+  },
+  "2840104621": {
+   "en": "Scan & Relay Satellites (DLC)",
+   "zh": "扫描中继卫星（DLC）",
+   "desc": "",
+   "ver": 11
+  },
+  "3536603467": {
+   "en": "Random Clothes",
+   "zh": "随机服装",
+   "desc": "",
+   "ver": 11
+  },
+  "2852279246": {
+   "en": "Rebuild Tiles",
+   "zh": "重建砖块",
+   "desc": "",
+   "ver": 11
+  },
+  "2778941969": {
+   "en": "Better Farming Effects and Tweaks",
+   "zh": "更好的农业效果与调整",
+   "desc": "",
+   "ver": 11
+  },
+  "1885249412": {
+   "en": "Adjustable Transformers",
+   "zh": "可调变压器",
+   "desc": "",
+   "ver": 11
+  },
+  "2191194318": {
+   "en": "WheezeWort without Phosphorite",
+   "zh": "无磷矿的芳香百合",
+   "desc": "",
+   "ver": 11
+  },
+  "2607620648": {
+   "en": "Mismatched Wire Finder",
+   "zh": "错配电线查找器",
+   "desc": "",
+   "ver": 11
+  },
+  "1887236601": {
+   "en": "Favorite Buildings ⭐ Custom Key Bindings // by @Ony 👾",
+   "zh": "收藏建筑 ⭐ 自定义快捷键 // by @Ony 👾",
+   "desc": "",
+   "ver": 11
+  },
+  "2820896505": {
+   "en": "Extended Bridges Fix - Bring Order To Your Factory",
+   "zh": "扩展桥修复 - 让工厂井然有序",
+   "desc": "",
+   "ver": 11
+  },
+  "3160195957": {
+   "en": "Paint your Pipes & Wires",
+   "zh": "给管道和电线刷色",
+   "desc": "",
+   "ver": 11
+  },
+  "3385429972": {
+   "en": "More Bionics",
+   "zh": "更多仿生人",
+   "desc": "",
+   "ver": 11
+  },
+  "2919833683": {
+   "en": "Single Asteroid Clusters",
+   "zh": "单小行星群",
+   "desc": "",
+   "ver": 11
+  },
+  "2119775064": {
+   "en": "Advanced Liquid Cooler",
+   "zh": "高级液体冷却器",
+   "desc": "",
+   "ver": 11
+  },
+  "2982311017": {
+   "en": "Reverse Bridges",
+   "zh": "反向桥",
+   "desc": "",
+   "ver": 11
+  },
+  "3797420331": {
+   "en": "On-Demand Production",
+   "zh": "按需生产",
+   "desc": "",
+   "ver": 11
+  },
+  "2014558219": {
+   "en": "Automation Expanded",
+   "zh": "自动化扩展",
+   "desc": "",
+   "ver": 11
+  },
+  "2020793956": {
+   "en": "Pacu Morphs",
+   "zh": "帕库鱼变种",
+   "desc": "",
+   "ver": 11
+  },
+  "3358334623": {
+   "en": "Mineral Processing - Mining",
+   "zh": "矿物加工 - 采矿",
+   "desc": "",
+   "ver": 11
+  },
+  "1810801031": {
+   "en": "Ethanol Geyser",
+   "zh": "乙醇间歇泉",
+   "desc": "",
+   "ver": 11
+  },
+  "3486175417": {
+   "en": "1000TLargeStorageLocker",
+   "zh": "1000 吨大容量储物柜",
+   "desc": "",
+   "ver": 11
+  },
+  "2042663291": {
+   "en": "Configurable Sweepy",
+   "zh": "可配置清扫机",
+   "desc": "",
+   "ver": 11
+  },
+  "3560856988": {
+   "en": "POIs Now Included",
+   "zh": "现在包含遗迹点",
+   "desc": "",
+   "ver": 11
+  },
+  "3609497409": {
+   "en": "Rendezvous Table",
+   "zh": "交谊桌",
+   "desc": "",
+   "ver": 11
+  },
+  "2844433909": {
+   "en": "Safe Autosave",
+   "zh": "安全自动保存",
+   "desc": "",
+   "ver": 11
+  },
+  "2616068109": {
+   "en": "No Suit Wear",
+   "zh": "宇航服不磨损",
+   "desc": "",
+   "ver": 11
+  },
+  "3612606893": {
+   "en": "Filterable Auto-Compost",
+   "zh": "可筛选自动堆肥",
+   "desc": "",
+   "ver": 11
+  },
+  "1852077143": {
+   "en": "Lightning fast Menus",
+   "zh": "极速菜单",
+   "desc": "",
+   "ver": 11
+  },
+  "1820831167": {
+   "en": "Laser Turret (Vanilla/DLC)",
+   "zh": "激光炮塔（原版/DLC）",
+   "desc": "",
+   "ver": 11
+  },
+  "3544371748": {
+   "en": "Splitters MK II",
+   "zh": "分流器 MK II",
+   "desc": "",
+   "ver": 11
+  },
+  "2825634502": {
+   "en": "Gambling Machine",
+   "zh": "赌博机",
+   "desc": "",
+   "ver": 11
+  },
+  "3683507975": {
+   "en": "Vision Not Included",
+   "zh": "视野有限",
+   "desc": "引入视野限制、增加探索感的玩法模组。",
+   "ver": 2
+  },
+  "3568684741": {
+   "en": "Forcefield Projectors",
+   "zh": "力场投射器",
+   "desc": "新增可投射力场的建筑。",
+   "ver": 2
+  },
+  "3347169088": {
+   "en": "Underground Conduit",
+   "zh": "地下管道",
+   "desc": "新增可埋设在地下的管道建筑。",
+   "ver": 2
+  },
+  "3803506841": {
+   "en": "Expeditions: The Shattered Planet",
+   "zh": "远征：破碎星球",
+   "desc": "新增破碎星球主题的远征内容。",
+   "ver": 2
+  },
+  "3503014942": {
+   "en": "Demolior Story Trait",
+   "zh": "Demolior 故事特质",
+   "desc": "新增 Demolior 主题的故事特质。",
+   "ver": 2
+  },
+  "3609476592": {
+   "en": "Darkness Not Excluded (Relit)",
+   "zh": "黑暗未被排除（重燃版）",
+   "desc": "让黑暗区域影响照明与视野的重制版本。",
+   "ver": 2
+  },
+  "3540078795": {
+   "en": "Skilled Enough",
+   "zh": "技能足够",
+   "desc": "放宽技能要求的玩法调整模组。",
+   "ver": 2
+  },
+  "3308563978": {
+   "en": "Chemical Processing - Biochemistry",
+   "zh": "化学加工 - 生物化学",
+   "desc": "化学加工系列中的生物化学内容。",
+   "ver": 2
+  },
+  "3510927460": {
+   "en": "Transit Tube Overlay",
+   "zh": "运输管道概览",
+   "desc": "在概览中显示运输管道网络。",
+   "ver": 2
+  },
+  "3047352164": {
+   "en": "Crash: The mod",
+   "zh": "Crash：模组",
+   "desc": "名为 Crash 的模组。",
+   "ver": 2
+  },
+  "3689351875": {
+   "en": "Circuit Not Included",
+   "zh": "电路未包含",
+   "desc": "新增需要自行布线的电路内容的模组。",
+   "ver": 2
+  },
+  "3718696016": {
+   "en": "Reorderable Todo List",
+   "zh": "可排序待办列表",
+   "desc": "让待办任务列表可以拖动排序。",
+   "ver": 2
+  },
+  "3823893994": {
+   "en": "Colony Performance Fixes",
+   "zh": "殖民地性能修复",
+   "desc": "修复影响殖民地运行性能的问题。",
+   "ver": 2
+  },
+  "3408518726": {
+   "en": "Loading Pip - Customizable Loading Screen",
+   "zh": "加载 Pip - 可自定义加载界面",
+   "desc": "可自定义加载画面的加载界面模组。",
+   "ver": 2
+  },
+  "3742298908": {
+   "en": "Configurable Airlock Door",
+   "zh": "可配置气闸门",
+   "desc": "可调整参数的气闸门建筑。",
+   "ver": 2
+  },
+  "3724635599": {
+   "en": "Adaptive Building Menu",
+   "zh": "自适应建造菜单",
+   "desc": "让建造菜单根据使用习惯自适应排序。",
+   "ver": 2
+  },
+  "3445166118": {
+   "en": "Smaller Camera Zoom In",
+   "zh": "更近的镜头缩放",
+   "desc": "允许镜头拉得更近。",
+   "ver": 2
+  },
+  "3305874874": {
+   "en": "Auto Drop Wrong Liquid",
+   "zh": "自动倒掉错误液体",
+   "desc": "自动倒掉管道中混入的错误液体。",
+   "ver": 2
+  },
+  "3565090654": {
+   "en": "Attribute Info Screen",
+   "zh": "属性信息界面",
+   "desc": "新增查看复制人属性的信息界面。",
+   "ver": 2
+  },
+  "3010968005": {
+   "en": "No Critter Overcrowding",
+   "zh": "小动物不再拥挤",
+   "desc": "取消小动物的拥挤惩罚。",
+   "ver": 2
+  },
+  "3508870243": {
+   "en": "Liquid Mercury Geyser",
+   "zh": "液态汞间歇泉",
+   "desc": "新增可喷出液态汞的间歇泉。",
+   "ver": 2
+  },
+  "3655492674": {
+   "en": "ONI: Retro Edition [beta]",
+   "zh": "缺氧：复古版 [测试]",
+   "desc": "复古风格画面与玩法改造的测试版模组。",
+   "ver": 2
+  },
+  "3819173399": {
+   "en": "Klei Stream Painting Skins",
+   "zh": "科雷直播画作皮肤",
+   "desc": "收录 Klei 直播中绘制的建筑皮肤。",
+   "ver": 2
+  },
+  "3690514626": {
+   "en": "Vine Trellis",
+   "zh": "藤蔓棚架",
+   "desc": "新增可攀爬的藤蔓棚架建筑。",
+   "ver": 2
+  },
+  "3386552780": {
+   "en": "Potato Power Banks",
+   "zh": "土豆充电宝",
+   "desc": "新增以土豆为能源的便携电池。",
+   "ver": 2
+  },
+  "3362048907": {
+   "en": "Cuties",
+   "zh": "可爱小家伙",
+   "desc": "新增可爱风格的小动物内容。",
+   "ver": 2
+  },
+  "3383726669": {
+   "en": "Happy Digging: Dwarf Edition Fixed Fixed",
+   "zh": "快乐挖掘：矮人版（二次修复）",
+   "desc": "挖掘手感与效率调整模组的修复版本。",
+   "ver": 2
+  },
+  "2694008506": {
+   "en": "Material Colored Tiles and more",
+   "zh": "材质着色砖块及更多",
+   "desc": "让砖块按建造材质显示颜色，并附带其他装饰项。",
+   "ver": 2
+  },
+  "3670972563": {
+   "en": "Geyser Swapper",
+   "zh": "间歇泉替换器",
+   "desc": "可把地图上的间歇泉替换为指定类型。",
+   "ver": 2
+  },
+  "3745293411": {
+   "en": "Map Overlay_repair",
+   "zh": "地图概览（修复版）",
+   "desc": "修复地图总览功能的版本。",
+   "ver": 2
+  },
+  "3538072658": {
+   "en": "Refined Metals Are Still Metals",
+   "zh": "精炼金属仍是金属",
+   "desc": "允许把精炼金属当作原矿金属使用。",
+   "ver": 2
+  },
+  "3204497859": {
+   "en": "Better Rebuilding",
+   "zh": "更好的重建",
+   "desc": "优化拆除后重建建筑的操作。",
+   "ver": 2
+  },
+  "2930191391": {
+   "en": "Extra Moulding Skins [Vanilla + DLC]",
+   "zh": "额外线脚皮肤 [原版 + DLC]",
+   "desc": "为建筑线脚添加更多外观皮肤。",
+   "ver": 2
+  },
+  "3736878109": {
+   "en": "Pinned Resource Row",
+   "zh": "固定资源栏",
+   "desc": "把常用资源固定在界面资源栏上。",
+   "ver": 2
+  },
+  "3552320454": {
+   "en": "Mementos! Recognize Individual Dupe Achievements",
+   "zh": "纪念品！识别每位复制人的成就",
+   "desc": "为每个复制人记录并展示独立成就。",
+   "ver": 2
+  },
+  "3741717611": {
+   "en": "Random Buildings Skin",
+   "zh": "随机建筑皮肤",
+   "desc": "建造时随机选用建筑外观皮肤。",
+   "ver": 2
+  },
+  "3609497880": {
+   "en": "Crabs flip Compost",
+   "zh": "螃蟹翻堆肥",
+   "desc": "让小螃蟹帮忙翻动堆肥。",
+   "ver": 2
+  },
+  "3478214979": {
+   "en": "Fabricator Recipe Control",
+   "zh": "制造机配方控制",
+   "desc": "可自定义制造机的配方与产出。",
+   "ver": 2
+  },
+  "2693850829": {
+   "en": "Block Decor Effects Behind Walls",
+   "zh": "墙体遮挡装饰效果",
+   "desc": "让墙体挡住其后的装饰度影响。",
+   "ver": 2
+  },
+  "1906475585": {
+   "en": "Customize your paints",
+   "zh": "自定义颜料",
+   "desc": "可自定义绘画与颜料的颜色。",
+   "ver": 2
+  },
+  "3671679281": {
+   "en": "Wireless Power - Fixed",
+   "zh": "无线电力（修复版）",
+   "desc": "无需电线即可远距离供电的修复版本。",
+   "ver": 2
+  },
+  "3671379574": {
+   "en": "Resource Dashboard",
+   "zh": "资源仪表盘",
+   "desc": "新增汇总各类资源储量与消耗的面板。",
+   "ver": 2
+  },
+  "2829258387": {
+   "en": "Attribute-based Workshop Restrictions",
+   "zh": "基于属性的工坊限制",
+   "desc": "按复制人属性限制可使用的工坊。",
+   "ver": 2
+  },
+  "3609531831": {
+   "en": "Rephysicalized",
+   "zh": "重新物理化",
+   "desc": "让游戏内物理与热学表现更真实的调整模组。",
+   "ver": 2
+  },
+  "3687352069": {
+   "en": "Super Rover",
+   "zh": "超级漫游车",
+   "desc": "强化漫游车的能力与功能。",
+   "ver": 2
+  },
+  "3426316307": {
+   "en": "Bionic Overclock",
+   "zh": "仿生人超频",
+   "desc": "允许对仿生人进行超频强化。",
+   "ver": 2
+  },
+  "3315371546": {
+   "en": "Map Revealer",
+   "zh": "地图揭示器",
+   "desc": "一键揭示整张地图的未探索区域。",
+   "ver": 2
+  },
+  "3766829264": {
+   "en": "Cells of Interest",
+   "zh": "关注格子",
+   "desc": "标记并高亮地图上值得关注的格子。",
+   "ver": 2
+  },
+  "3687060621": {
+   "en": "Customize and edit Duplicant traits",
+   "zh": "自定义与编辑复制人特质",
+   "desc": "可查看并修改复制人的特质。",
+   "ver": 2
+  },
+  "3425252325": {
+   "en": "Auto Drop Gas Bottler",
+   "zh": "自动卸下装瓶器",
+   "desc": "装瓶器装满后自动卸下气瓶。",
+   "ver": 2
+  },
+  "2977728791": {
+   "en": "Preset Manager",
+   "zh": "预设管理器",
+   "desc": "保存并快速套用建筑与设置预设。",
+   "ver": 2
+  },
+  "3563131181": {
+   "en": "Multi threaded simulation",
+   "zh": "多线程模拟",
+   "desc": "尝试用多线程加速游戏模拟。",
+   "ver": 2
+  },
+  "3818420082": {
+   "en": "Shinebug Jar",
+   "zh": "发光虫罐",
+   "desc": "新增可装发光虫的罐子。",
+   "ver": 2
+  },
+  "3703748819": {
+   "en": "Flood Fill Tools",
+   "zh": "区域填充工具",
+   "desc": "批量填充建造与拆除的工具。",
+   "ver": 2
+  },
+  "3417326857": {
+   "en": "Lagoo [Revived]",
+   "zh": "拉古 [复活版]",
+   "desc": "恢复拉古相关内容的版本。",
+   "ver": 2
+  },
+  "3651975886": {
+   "en": "Mining Reimagined",
+   "zh": "采掘重构",
+   "desc": "重新设计采掘玩法与产出。",
+   "ver": 2
+  },
+  "3555374847": {
+   "en": "Map Overlay [Prehistoric DLC]",
+   "zh": "地图概览 [史前 DLC]",
+   "desc": "为史前 DLC 提供的地图总览视图。",
+   "ver": 2
+  },
+  "3383357240": {
+   "en": "Print Faraday",
+   "zh": "打印法拉第",
+   "desc": "新增名为 Faraday 的可打印内容。",
+   "ver": 2
+  },
+  "3089113205": {
+   "en": "[Vanilla + DLC] Biobot Upgrades",
+   "zh": "[原版 + DLC] 仿生机器人升级",
+   "desc": "为仿生机器人增加升级项。",
+   "ver": 2
+  },
+  "2915844170": {
+   "en": "Critter Shedding",
+   "zh": "小动物脱毛",
+   "desc": "让小动物定期掉落可收集的毛发。",
+   "ver": 2
+  },
+  "3746622017": {
+   "en": "Natural Backwall",
+   "zh": "自然背景墙",
+   "desc": "可用自然材料建造背景墙。",
+   "ver": 2
+  },
+  "3743166025": {
+   "en": "Deconstruct Only Buildings (Fix for Aquatic)",
+   "zh": "仅拆除建筑（水生版修复）",
+   "desc": "只拆除建筑而不破坏地形，水生 DLC 修复版。",
+   "ver": 2
+  },
+  "3583419724": {
+   "en": "Mutations++",
+   "zh": "变异 ++",
+   "desc": "扩充植物变异的种类与效果。",
+   "ver": 2
+  },
+  "2875347670": {
+   "en": "Hysteresis Storage",
+   "zh": "迟滞储罐",
+   "desc": "按上下限自动启停的储罐控制。",
+   "ver": 2
+  },
+  "3398520692": {
+   "en": "Trash Cans (Trashcans Fixed)",
+   "zh": "垃圾桶（修复版）",
+   "desc": "新增垃圾桶并修复原版相关问题。",
+   "ver": 2
+  },
+  "2809687723": {
+   "en": "Dupes Logistics",
+   "zh": "复制人物流",
+   "desc": "优化复制人的搬运与物流调度。",
+   "ver": 2
+  },
+  "3743015529": {
+   "en": "Zinc Volcano",
+   "zh": "锌火山",
+   "desc": "新增可产出锌的火山。",
+   "ver": 2
+  },
+  "3568711018": {
+   "en": "Improved Radbolt Handling",
+   "zh": "改良辐射弹操作",
+   "desc": "优化辐射弹的装填与运输。",
+   "ver": 2
+  },
+  "3042467105": {
+   "en": "Darkness Not Excluded (fixed)",
+   "zh": "不排除黑暗（修复版）",
+   "desc": "让黑暗影响视野与照明的修复版本。",
+   "ver": 2
+  },
+  "2955304767": {
+   "en": "Claim Notification",
+   "zh": "认领通知",
+   "desc": "有可认领物品时弹出提示。",
+   "ver": 2
+  },
+  "3522638280": {
+   "en": "Compact Research",
+   "zh": "紧凑研究",
+   "desc": "压缩研究界面与科技树布局。",
+   "ver": 2
+  },
+  "3523317587": {
+   "en": "Trapdoors & Floor Hatches Revived",
+   "zh": "活板门与地板舱口（复活版）",
+   "desc": "恢复活板门与地板舱口建筑。",
+   "ver": 2
+  },
+  "2499782382": {
+   "en": "HVAC Expansion",
+   "zh": "暖通空调扩展",
+   "desc": "扩充供暖、通风与空调类建筑。",
+   "ver": 2
+  },
+  "3329512249": {
+   "en": "Upgradeable Dupes And Critters",
+   "zh": "可升级的复制人与小动物",
+   "desc": "为复制人和小动物增加升级系统。",
+   "ver": 2
+  },
+  "2823469509": {
+   "en": "So Many Dupes",
+   "zh": "大量复制人",
+   "desc": "放宽人口上限，支持更多复制人。",
+   "ver": 2
+  },
+  "2794198686": {
+   "en": "Hydrocactus",
+   "zh": "水仙人掌",
+   "desc": "新增可产水的水仙人掌植物。",
+   "ver": 2
+  },
+  "2587551532": {
+   "en": "Customize Recipe",
+   "zh": "自定义配方",
+   "desc": "可编辑建筑与机器的生产配方。",
+   "ver": 2
+  },
+  "3509481763": {
+   "en": "Bigger Gas Reservoir (x10)",
+   "zh": "更大的储气罐（10 倍）",
+   "desc": "储气罐容量提升为原来的十倍。",
+   "ver": 2
+  },
+  "2938304376": {
+   "en": "Balloon Dispenser",
+   "zh": "气球发放器",
+   "desc": "新增可发放气球的装饰建筑。",
+   "ver": 2
+  },
+  "2627657947": {
+   "en": "[Vanilla + DLC] Diseases Expanded",
+   "zh": "[原版 + DLC] 疾病扩展",
+   "desc": "新增更多疾病种类与机制。",
+   "ver": 2
+  },
+  "2266608310": {
+   "en": "Spooky Pumpkin",
+   "zh": "诡异南瓜",
+   "desc": "新增万圣节风格的南瓜装饰。",
+   "ver": 2
+  },
+  "3836950960": {
+   "en": "New Skills",
+   "zh": "新技能",
+   "desc": "为复制人增加新的技能分支。",
+   "ver": 2
+  },
+  "3789151799": {
+   "en": "Utility Layers",
+   "zh": "管线图层",
+   "desc": "分图层查看电线、管道等管线。",
+   "ver": 2
+  },
+  "3535712801": {
+   "en": "Wood Pile Reconstructible",
+   "zh": "可重建的木堆",
+   "desc": "让木堆可以重新建造。",
+   "ver": 2
+  },
+  "2803999640": {
+   "en": "[Vanilla + DLC] Real Calories Info",
+   "zh": "[原版 + DLC] 真实卡路里信息",
+   "desc": "显示食物真实的卡路里数值。",
+   "ver": 2
+  },
+  "3635632392": {
+   "en": "Antigravity - Multiplayer Mod",
+   "zh": "反重力 - 多人模组",
+   "desc": "支持多人联机并加入反重力元素的模组。",
+   "ver": 2
+  },
+  "3591826138": {
+   "en": "Leaky Caramel Fissure",
+   "zh": "渗漏焦糖裂隙",
+   "desc": "新增会渗出焦糖的地质裂隙。",
+   "ver": 2
+  },
+  "3527869170": {
+   "en": "Not So Fast Running Animations",
+   "zh": "别跑那么快的动画",
+   "desc": "放慢复制人奔跑动画的速度。",
+   "ver": 2
+  },
+  "3421420606": {
+   "en": "Gravitas Buildings Builadable",
+   "zh": "可建造的 Gravitas 建筑",
+   "desc": "解锁 Gravitas 系列建筑供建造。",
+   "ver": 2
+  },
+  "1828749978": {
+   "en": "Automated Colony",
+   "zh": "自动化殖民地",
+   "desc": "提供整套殖民地自动化方案。",
+   "ver": 2
+  },
+  "3494305999": {
+   "en": "ArtifactsPlus",
+   "zh": "神器增强",
+   "desc": "扩充可获取的神器与效果。",
+   "ver": 2
+  },
+  "3432731289": {
+   "en": "Indestructible solar panels",
+   "zh": "不可摧毁的太阳能板",
+   "desc": "让太阳能板不再因环境损毁。",
+   "ver": 2
+  },
+  "3339050792": {
+   "en": "Advanced Storage(V5)",
+   "zh": "高级储存（V5）",
+   "desc": "大容量储存建筑的第五版。",
+   "ver": 2
+  },
+  "2863383492": {
+   "en": "Daily Routine",
+   "zh": "日常作息",
+   "desc": "为复制人安排每日作息计划。",
+   "ver": 2
+  },
+  "1904543022": {
+   "en": "Old Liquid Reservoir [Skin]",
+   "zh": "旧式储液罐 [皮肤]",
+   "desc": "旧版储液罐的外观皮肤。",
+   "ver": 2
+  },
+  "1713359495": {
+   "en": "Speed Control - Outdated",
+   "zh": "速度控制（已过时）",
+   "desc": "调整游戏运行速度的旧版模组。",
+   "ver": 2
+  },
+  "2584828134": {
+   "en": "Double Bed [ BROKEN ]",
+   "zh": "双人床 [已损坏]",
+   "desc": "新增双人床建筑（当前已失效）。",
+   "ver": 2
+  },
+  "3052222549": {
+   "en": "Trash Cans",
+   "zh": "垃圾桶",
+   "desc": "新增可销毁物品的垃圾桶。",
+   "ver": 2
+  },
+  "2819853217": {
+   "en": "More Plants",
+   "zh": "更多植物",
+   "desc": "新增多种可种植植物。",
+   "ver": 2
+  },
+  "2995333290": {
+   "en": "NeodymiumStyle Hairstyle MOD for Dupery ALL-IN",
+   "zh": "Neodymium 风格发型（Dupery 整合版）",
+   "desc": "为 Dupery 整合包添加 Neodymium 风格发型。",
+   "ver": 2
   }
+ }
 }
